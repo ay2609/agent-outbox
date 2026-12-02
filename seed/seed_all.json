@@ -1,0 +1,2782 @@
+[
+ {
+  "company": "Marlowe",
+  "website": null,
+  "description": "AI infrastructure startup (industry per ranking; no description seen)",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 277000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": "Only ranking-table data seen (amount, date, lead, industry)."
+ },
+ {
+  "company": "Warhound",
+  "website": null,
+  "description": "Defense startup building a US supply of cloned/genetically engineered military working dogs",
+  "sectors": [
+   "defense",
+   "biotech"
+  ],
+  "stage": "seed",
+  "amount_usd": 200000000,
+  "announced_on": "2026-10-24",
+  "lead_investors": [],
+  "investors": [
+   "In-Q-Tel",
+   "Sequoia Capital",
+   "ARK Invest",
+   "Franklin Templeton",
+   "8VC",
+   "Breyer Capital",
+   "Lux Capital",
+   "Builders VC"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://pulse2.com/warhound-launches-with-200-million-seed-round-to-build-domestic-military-working-dog-supply/",
+  "source_name": "pulse2.com",
+  "notes": "Lead not named in article; list of backers partial."
+ },
+ {
+  "company": "Dulo",
+  "website": null,
+  "description": "Foundation models for hardware and engineering design ('Engineering Superintelligence'), co-founded by Sebastian Thrun and Adrian Aoun",
+  "sectors": [
+   "foundation_models",
+   "hardware"
+  ],
+  "stage": "seed",
+  "amount_usd": 130000000,
+  "announced_on": "2026-10-31",
+  "lead_investors": [],
+  "investors": [
+   "Marc Benioff",
+   "John Doerr",
+   "Eric Schmidt",
+   "Ram Shriram",
+   "Yuri Milner",
+   "Construct Capital",
+   "Lowercarbon Capital",
+   "Bling Capital",
+   "BoxGroup",
+   "SV Angel",
+   "Haun Ventures",
+   "Scribble Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://pulse2.com/dulo-raises-130-million-seed-funding-to-build-engineering-superintelligence",
+  "source_name": "pulse2.com",
+  "notes": "Date is article publication date (valueaddvc lists Oct 29). Lead not stated."
+ },
+ {
+  "company": "Dream Labs",
+  "website": null,
+  "description": "AI company building foundation models for robots",
+  "sectors": [
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "seed",
+  "amount_usd": 90000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "B Capital"
+  ],
+  "investors": [
+   "Kindred Ventures",
+   "A.Capital",
+   "Unusual Ventures",
+   "SV Angel",
+   "Wing VC",
+   "Scribble VC",
+   "Adrian Aoun"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/dream-labs-raises-90m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date per valueaddvc ranking; Raise Track newsletter dated 2026-10-20."
+ },
+ {
+  "company": "Arda Industries",
+  "website": null,
+  "description": "AI platform for manufacturing engineering",
+  "sectors": [
+   "software",
+   "hardware"
+  ],
+  "stage": "seed",
+  "amount_usd": 72000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [
+   "Accel",
+   "Founders Fund"
+  ],
+  "investors": [
+   "Khosla Ventures",
+   "XYZ Venture Capital"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/arda-industries-raises-232m-in-total-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "$72M seed as part of $232M total funding; Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "&Truth",
+  "website": null,
+  "description": "Mathematically proving code is correct / universal verification for code (devtools)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 70000000,
+  "announced_on": "2026-10-31",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": "Ranking-table data; headline pages seen via search only (pulse2, valueaddvc)."
+ },
+ {
+  "company": "42AI",
+  "website": null,
+  "description": "Behavioral world model that predicts human behavior; emerged from stealth",
+  "sectors": [
+   "ml_research",
+   "foundation_models"
+  ],
+  "stage": "seed",
+  "amount_usd": 62500000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Israel",
+  "source_url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
+  "source_name": "techcrunch.com",
+  "notes": "Investors not seen. Israel per aiweekly headline."
+ },
+ {
+  "company": "Wabi",
+  "website": null,
+  "description": "Consumer startup (industry per ranking)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 55000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "IVP"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": null
+ },
+ {
+  "company": "Different",
+  "website": null,
+  "description": "Startup (industry not listed)",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": 48000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [
+   "General Catalyst"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": null
+ },
+ {
+  "company": "Machenta",
+  "website": null,
+  "description": "Frontier AI company developing a foundation model for robots",
+  "sectors": [
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "seed",
+  "amount_usd": 40000000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [
+   "Creandum",
+   "Union Square Ventures"
+  ],
+  "investors": [],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/10/machenta-raises-40m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Corridian",
+  "website": null,
+  "description": "Ultra-large autonomous underwater vehicles that carry shipping containers for military cargo",
+  "sectors": [
+   "defense",
+   "autonomy"
+  ],
+  "stage": "seed",
+  "amount_usd": 38000000,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "Point72 Ventures"
+  ],
+  "investors": [
+   "Balerion Space Ventures",
+   "Harpoon Ventures",
+   "DCVC",
+   "Marlinspike"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://thenextweb.com/news/corridian-38m-seed-point72-underwater-drones-stealth-logistics",
+  "source_name": "thenextweb.com",
+  "notes": "HQ not explicitly stated; described as New England defence startup."
+ },
+ {
+  "company": "Watchtower Labs",
+  "website": null,
+  "description": "AI-native applications for military operations and decision-making",
+  "sectors": [
+   "defense",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 35000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [
+   "Shield Capital",
+   "Conviction"
+  ],
+  "investors": [
+   "Founders Fund"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/watchtower-labs-raises-35m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date per valueaddvc; newsletter dated 2026-10-22."
+ },
+ {
+  "company": "Enact Intelligence",
+  "website": null,
+  "description": "Physical AI company",
+  "sectors": [
+   "physical_ai"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 30000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [
+   "redalpine",
+   "Notion Capital",
+   "firstminute capital",
+   "Arthur Mensch",
+   "Yann LeCun",
+   "Andrew Lonsberry"
+  ],
+  "hq_country": "Switzerland",
+  "source_url": "https://www.finsmes.com/2026/10/enact-intelligence-raises-30m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Raise Track labels pre-seed while finsmes URL says seed. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Remanence",
+  "website": null,
+  "description": "Turns AI agent data into models companies own",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "EQT Ventures",
+   "FirstMark"
+  ],
+  "investors": [
+   "Zero Prime",
+   "Emblem",
+   "Drysdale",
+   "Global Founders Capital",
+   "Yellow"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/remanence",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Maxinsights",
+  "website": null,
+  "description": "Data layer for physical AI",
+  "sectors": [
+   "physical_ai",
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 30000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Peak XV Partners"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": "Lead per valueaddvc; Santa Clara per mean.ceo; mean.ceo dates it Oct 27."
+ },
+ {
+  "company": "Slingshot Insurance",
+  "website": null,
+  "description": "Insurance startup (industry per ranking)",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 27000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": null
+ },
+ {
+  "company": "Bharat Semi",
+  "website": null,
+  "description": "Chip startup targeting the AI sensor market",
+  "sectors": [
+   "semiconductors",
+   "sensors",
+   "edge_ai"
+  ],
+  "stage": "seed",
+  "amount_usd": 24000000,
+  "announced_on": "2026-11-15",
+  "lead_investors": [
+   "Info Edge Group",
+   "South Park Commons",
+   "Indusbridge Ventures"
+  ],
+  "investors": [
+   "Valour Capital",
+   "Micromax",
+   "Gaingels"
+  ],
+  "hq_country": "India",
+  "source_url": "https://aifunding.me/companies/bharat-semi",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Rendezvous Robotics",
+  "website": null,
+  "description": "Spacecraft that assemble themselves in orbit",
+  "sectors": [
+   "space",
+   "robotics"
+  ],
+  "stage": "seed",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "MaC Venture Capital",
+   "Toyota Ventures"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": "mean.ceo dates it Oct 28; Golden, CO."
+ },
+ {
+  "company": "Accountable",
+  "website": null,
+  "description": "Startup (industry not listed)",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Acrew Capital",
+   "M13"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": null
+ },
+ {
+  "company": "Supertake",
+  "website": null,
+  "description": "AI agents that turn market predictions into stock portfolios",
+  "sectors": [
+   "fintech",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Adjacent"
+  ],
+  "investors": [
+   "Coinbase Ventures",
+   "Union Square Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/supertake",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Lute",
+  "website": null,
+  "description": "Giving robots a sense of touch",
+  "sectors": [
+   "robotics",
+   "sensors"
+  ],
+  "stage": "seed",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [
+   "OTB Ventures",
+   "FORWARD.one",
+   "Seedcamp",
+   "Credo Ventures"
+  ],
+  "investors": [
+   "Inovo VC",
+   "ff Venture Capital",
+   "Borusan Ventures",
+   "Naval Ravikant"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/lute",
+  "source_name": "aifunding.me",
+  "notes": "Listed as pre-seed and seed combined."
+ },
+ {
+  "company": "Sunlight AI",
+  "website": null,
+  "description": "Payments and operations platform for independent medical practices",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 17400000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "Basis Set Ventures"
+  ],
+  "investors": [
+   "Sofeon Ventures",
+   "Social Leverage",
+   "Actions Capital",
+   "Overlook Ventures",
+   "Early Light Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/sunlight-ai-raises-17-4m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date per valueaddvc; newsletter 2026-10-20."
+ },
+ {
+  "company": "Dream",
+  "website": null,
+  "description": "Cybersecurity startup (per ranking)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 17000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026",
+  "source_name": "valueaddvc.com",
+  "notes": null
+ },
+ {
+  "company": "Ravical",
+  "website": null,
+  "description": "Accounting software",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 17000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Shapers",
+   "Lakestar",
+   "Pitchdrive"
+  ],
+  "investors": [],
+  "hq_country": "Belgium",
+  "source_url": "https://blog.mean.ceo/startup-funding-announcements-news-november-2026/",
+  "source_name": "blog.mean.ceo",
+  "notes": "Ghent-based."
+ },
+ {
+  "company": "Brava Security",
+  "website": null,
+  "description": "AI-driven Security Operations Platform",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "F2 Venture Capital",
+   "Pitango"
+  ],
+  "investors": [
+   "Angel investors incl. Anthropic, Microsoft, Check Point executives"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/brava-security-raises-15m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Plurai",
+  "website": null,
+  "description": "Simulation infrastructure for trustworthy, self-improving AI agents",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 13000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Team8"
+  ],
+  "investors": [
+   "U&I",
+   "Velocity",
+   "Mercer",
+   "Udi Mokady"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.thesaasnews.com/news/plurai-raises-13m-seed/",
+  "source_name": "thesaasnews.com",
+  "notes": null
+ },
+ {
+  "company": "Voyage Labs",
+  "website": null,
+  "description": "Specialized AI travel assistant",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 12000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Kleiner Perkins"
+  ],
+  "investors": [
+   "SignalFire",
+   "SV Angel"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/voyage-labs",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Vero Security",
+  "website": null,
+  "description": "AI security engineering",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 11000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "TLV Partners"
+  ],
+  "investors": [
+   "GTM Capital",
+   "Maple Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/vero-security",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Syncere",
+  "website": null,
+  "description": "Home robotics platform",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 11000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "a16z Speedrun"
+  ],
+  "investors": [
+   "Draper Associates",
+   "Physical World",
+   "Sequel",
+   "SeaX Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/syncere-raises-11m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Clark",
+  "website": null,
+  "description": "AI tools for audit and assurance professionals",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 11000000,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "Touring Capital"
+  ],
+  "investors": [
+   "Marathon Management Partners",
+   "Rerail",
+   "Sofeon Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/clark-raises-11m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date. Total funding $16M."
+ },
+ {
+  "company": "Allox",
+  "website": null,
+  "description": "Allosteric drug discovery platform",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "seed",
+  "amount_usd": 10500000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Asabys"
+  ],
+  "investors": [
+   "CDTI (SICC Innvierte)",
+   "Institut Catala de Finances"
+  ],
+  "hq_country": "Spain",
+  "source_url": "https://www.finsmes.com/2026/10/allox-raises-10-5m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 9.4M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "nextesy",
+  "website": null,
+  "description": "AI bookkeeping automation for SMEs",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 10400000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [
+   "Swisscom Ventures"
+  ],
+  "investors": [
+   "HIAG Beteiligung Holding AG",
+   "Fifth Quarter Ventures",
+   "Herbert VC",
+   "Look AI Ventures"
+  ],
+  "hq_country": "Switzerland",
+  "source_url": "https://aifunding.me/companies/nextesy",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Neuron Industries",
+  "website": null,
+  "description": "AI-native industrial controller (hardware and software)",
+  "sectors": [
+   "hardware",
+   "embedded",
+   "physical_ai"
+  ],
+  "stage": "seed",
+  "amount_usd": 10000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "FCVC",
+   "Obvious Ventures"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Thin Line Capital",
+   "Zee Prime Capital",
+   "Founder Factor"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/neuron-industries-raises-10m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Physicl",
+  "website": null,
+  "description": "Realistic simulation for world-model and robot builders",
+  "sectors": [
+   "physical_ai",
+   "robotics",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 10000000,
+  "announced_on": "2026-11-06",
+  "lead_investors": [
+   "Inovia Capital"
+  ],
+  "investors": [
+   "US Venture Partners"
+  ],
+  "hq_country": null,
+  "source_url": "https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/",
+  "source_name": "techcrunch.com",
+  "notes": "Country not stated in page seen."
+ },
+ {
+  "company": "Ultra Security",
+  "website": null,
+  "description": "Agentic security platform for autonomous agents",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 10000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [
+   "Ludlow Ventures",
+   "Hidden Capital",
+   "Entree Capital",
+   "Detroit Venture Partners",
+   "firedrop",
+   "FDVC"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/ultra-security-raises-10m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Vuon",
+  "website": null,
+  "description": "Makes AI agents accurate with company data; founded by Stripe alumni",
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 10000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Nat Friedman",
+   "Daniel Gross"
+  ],
+  "investors": [
+   "Shine Capital",
+   "Twine Ventures",
+   "Guillermo Rauch"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/vuon",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Dante Security",
+  "website": null,
+  "description": "Tracks enterprise AI agent activity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 10000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "NFX"
+  ],
+  "investors": [
+   "Alpha Drive",
+   "Inovia Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/dante-security",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Forgepoint",
+  "website": null,
+  "description": "AI inside-sales rep platform for manufacturing",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 9800000,
+  "announced_on": "2026-10-15",
+  "lead_investors": [
+   "Primary Venture Partners",
+   "a16z speedrun"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/forgepoint-raises-9-8m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "XRlabs",
+  "website": null,
+  "description": "Surgical platform bringing real-time AI into the operating room",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "seed",
+  "amount_usd": 8400000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "Playground Global"
+  ],
+  "investors": [
+   "Eka Ventures"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/10/xrlabs-raises-8-4m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Fermat",
+  "website": null,
+  "description": "AI fashion platform expanding to New York",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 8000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Kibo Ventures",
+   "Lunar Ventures"
+  ],
+  "investors": [
+   "PROfounders Capital",
+   "Masia",
+   "Blue Wire Capital",
+   "Common Magic",
+   "Betaworks"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/fermat",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Ancep",
+  "website": null,
+  "description": "AI software for financial services (insurance brokers)",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 8500000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Creandum"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Vicus Ventures",
+   "Christa Davies"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://nordic9.com/news/ancep-raised-85m-seed-led-by-creandum-with-kl/",
+  "source_name": "nordic9.com",
+  "notes": null
+ },
+ {
+  "company": "Unsiloed AI",
+  "website": null,
+  "description": "Makes enterprise documents usable by AI agents",
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 7500000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Felicis Ventures"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Orange Collective",
+   "Uncorrelated Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/unsiloed-ai",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Gallium Defense",
+  "website": null,
+  "description": "3D drone detection radars",
+  "sectors": [
+   "defense",
+   "sensors",
+   "drones"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "Keen Venture Partners",
+   "360 Capital"
+  ],
+  "investors": [
+   "Omnes Capital",
+   "Polytechnique Ventures"
+  ],
+  "hq_country": "France",
+  "source_url": "https://www.finsmes.com/2026/11/gallium-defense-raises-e7-1m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 7.1M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "PreScalar",
+  "website": null,
+  "description": "Software and testing infrastructure for manufacturing",
+  "sectors": [
+   "software",
+   "hardware"
+  ],
+  "stage": "seed",
+  "amount_usd": 7000000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [
+   "Dynamo Ventures",
+   "BMW i Ventures"
+  ],
+  "investors": [
+   "Blue Wire Capital",
+   "Uplift Ventures",
+   "Antler"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/prescalar-raises-7m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Dots",
+  "website": null,
+  "description": "IT logistics platform for fast-growing startups (procurement, equipment delivery, asset management)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 7000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Tzalir Momentum"
+  ],
+  "investors": [
+   "GlobalDots Opportunity Fund"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://aifunding.me/companies/dots",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Northstar Security",
+  "website": null,
+  "description": "Security startup emerged from stealth",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 7000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [
+   "Wing Venture Capital"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://blog.mean.ceo/startup-funding-announcements-news-november-2026/",
+  "source_name": "blog.mean.ceo",
+  "notes": null
+ },
+ {
+  "company": "Aformic",
+  "website": null,
+  "description": "Autonomous mobile robots and fleet-management software for manufacturing/defense",
+  "sectors": [
+   "robotics",
+   "autonomy",
+   "defense"
+  ],
+  "stage": "seed",
+  "amount_usd": 6950000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "Veteran Ventures Capital"
+  ],
+  "investors": [
+   "ff Venture Capital",
+   "Red Beard Ventures",
+   "Mana Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/aformic-raises-6-95m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Veridox",
+  "website": null,
+  "description": "Helps insurers spot AI-faked claims",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 6500000,
+  "announced_on": "2026-12-01",
+  "lead_investors": [
+   "PXN Ventures"
+  ],
+  "investors": [
+   "Seed X Liechtenstein",
+   "Haatch",
+   "Outward VC"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/veridox",
+  "source_name": "aifunding.me",
+  "notes": "Reported as $6.5M by aifunding.me."
+ },
+ {
+  "company": "Lette",
+  "website": null,
+  "description": "AI operating system for institutional residential property operators",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 6500000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [
+   "Peak"
+  ],
+  "investors": [
+   "Heliad",
+   "Foreword VC",
+   "Pitchdrive",
+   "Adeline",
+   "Des Traynor"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/10/lette-raises-6-5m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Nyquis",
+  "website": null,
+  "description": "Continuous monitoring systems for the electrical grid",
+  "sectors": [
+   "energy",
+   "sensors"
+  ],
+  "stage": "seed",
+  "amount_usd": 6300000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Gigascale Capital",
+   "South Park Commons"
+  ],
+  "investors": [
+   "Allison Pickens Ventures",
+   "Friale",
+   "Sovereign's Capital",
+   "Pioneer Fund",
+   "Script Capital",
+   "Lost Coast Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/nyquis-raises-6-3m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Solvera",
+  "website": null,
+  "description": "AI-native engineering firm for construction",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 6300000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "Seedcamp"
+  ],
+  "investors": [
+   "Construct Venture",
+   "Inception Fund",
+   "Momentum",
+   "Obos Ventures",
+   "PSV Tech",
+   "Sondo",
+   "The Nordic Web Ventures"
+  ],
+  "hq_country": "Norway",
+  "source_url": "https://www.finsmes.com/2026/10/solvera-raises-6-3m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Loamy",
+  "website": null,
+  "description": "Agentic AI operations platform for the food supply chain",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 6000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [
+   "Zeal Capital Partners"
+  ],
+  "investors": [
+   "Slauson & Co.",
+   "Supply Change Capital",
+   "Amplify.LA"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/loamy-raises-6m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Soket AI",
+  "website": null,
+  "description": "Indian AI company; announced with about $21M IndiaAI Mission support",
+  "sectors": [
+   "foundation_models",
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 6000000,
+  "announced_on": "2026-12-01",
+  "lead_investors": [],
+  "investors": [
+   "Bajaj Finserv",
+   "Pennant Technologies",
+   "Finvolve"
+  ],
+  "hq_country": "India",
+  "source_url": "https://aifunding.me/companies/soket-ai",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Nomadic Drone",
+  "website": null,
+  "description": "Drone company serving regulated energy sector; HQ moved to Germany",
+  "sectors": [
+   "drones"
+  ],
+  "stage": "seed",
+  "amount_usd": 6000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Foundamental"
+  ],
+  "investors": [
+   "Verve Ventures",
+   "Cyan Ventures",
+   "Outlander VC",
+   "Asia2G Capital"
+  ],
+  "hq_country": "Germany",
+  "source_url": "https://nordic9.com/news/nomadic-drone-raised-6-million-in-a-seed-fund/",
+  "source_name": "nordic9.com",
+  "notes": "Page inconsistent on $ vs EUR 6M; primary country tag Norway."
+ },
+ {
+  "company": "Coprod",
+  "website": null,
+  "description": "Robotics startup from EPFL founders",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 6000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Founderful",
+   "PROTOTYPE"
+  ],
+  "investors": [
+   "General Catalyst",
+   "Pace Ventures",
+   "Kima Ventures",
+   "Venture Kick"
+  ],
+  "hq_country": "Switzerland",
+  "source_url": "https://aifunding.me/companies/coprod",
+  "source_name": "aifunding.me",
+  "notes": "Country inferred from EPFL; not stated by source."
+ },
+ {
+  "company": "Maple",
+  "website": null,
+  "description": "AI products that protect user data",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 5300000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "Epic Ventures"
+  ],
+  "investors": [
+   "Draper Associates",
+   "Planetary VC",
+   "Epoch VC"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/maple",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "DropGenie",
+  "website": null,
+  "description": "Functional biology company generating discovery data from patient-derived cells",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "seed",
+  "amount_usd": 5000000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [],
+  "investors": [
+   "BDC Thrive Venture Fund",
+   "Skeleton Key",
+   "Merck Global Health Innovation Fund",
+   "CQDM",
+   "Real Ventures",
+   "Anges Quebec"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/dropgenie-raises-5m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Described as seed+. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Verra",
+  "website": null,
+  "description": "Helps consulting firms retain institutional knowledge",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 5000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "Kearny Jackson"
+  ],
+  "investors": [
+   "a16z Speedrun",
+   "Petra"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/verra",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Homa",
+  "website": null,
+  "description": "AI-powered homebuying platform and licensed brokerage",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 5000000,
+  "announced_on": "2026-10-16",
+  "lead_investors": [
+   "Quiet Capital"
+  ],
+  "investors": [
+   "Restive Ventures",
+   "Cambrian Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/homa-raises-5m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Matters",
+  "website": null,
+  "description": "AI-native personal finance platform",
+  "sectors": [
+   "fintech",
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 5000000,
+  "announced_on": "2026-10-16",
+  "lead_investors": [],
+  "investors": [
+   "Jakob Johansson",
+   "Knut Fraengsmyr",
+   "Douglas Stark",
+   "Johan Bladh"
+  ],
+  "hq_country": "Sweden",
+  "source_url": "https://www.finsmes.com/2026/10/matters-raises-5m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Hardshell",
+  "website": null,
+  "description": "Software that redacts sensitive information from AI tools",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 5000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/hardshell-funding-round-seed-6886fc",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Quantum Moledet",
+  "website": null,
+  "description": "No description in source",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": 4900000,
+  "announced_on": "2026-12-01",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/quantum-moledet-funding-round-deeac2",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Pedestal AI",
+  "website": null,
+  "description": "Agentic supply chain software",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 4700000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Eclipse"
+  ],
+  "investors": [
+   "RRE Ventures",
+   "Converge VC",
+   "Timescale Ventures",
+   "VitalStage"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/pedestal-ai",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Lato Labs",
+  "website": null,
+  "description": "AI agents for private-equity due-diligence calls (YC S26)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 4700000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Air Street Capital",
+   "Axiom Partners"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Paul Graham",
+   "Montis Capital",
+   "Smok Ventures",
+   "Inception Fund",
+   "Concept Ventures"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://nordic9.com/news/lato-labs-raised-a-47-million-seed-round-co-l/",
+  "source_name": "nordic9.com",
+  "notes": "Page inconsistent on $ vs EUR; aifunding.me dates it 2026-11-19."
+ },
+ {
+  "company": "Tano AI",
+  "website": null,
+  "description": "AI advertising/marketing software company",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 4000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Cherry Ventures"
+  ],
+  "investors": [
+   "Seedcamp",
+   "The Players Fund"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://nordic9.com/news/tano-ai-raised-4-million-in-a-seed-funding-ro/",
+  "source_name": "nordic9.com",
+  "notes": null
+ },
+ {
+  "company": "OOAK Lab",
+  "website": null,
+  "description": "Data platform for AI labs to train agents on real work environments",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 3700000,
+  "announced_on": "2026-12-01",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/ooak-lab-funding-round-seed-b17aa0",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Neurava",
+  "website": null,
+  "description": "Giving control back to patients with uncontrolled epilepsy",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "seed",
+  "amount_usd": 3500000,
+  "announced_on": "2026-12-02",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/neurava-funding-round-c04cbd",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Green Growth",
+  "website": null,
+  "description": "Clean energy",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "seed",
+  "amount_usd": 3200000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Japan",
+  "source_url": "https://blog.mean.ceo/startup-funding-announcements-news-november-2026/",
+  "source_name": "blog.mean.ceo",
+  "notes": null
+ },
+ {
+  "company": "Wilgot",
+  "website": null,
+  "description": "Agentic commerce for brands",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 3000000,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Industrifonden"
+  ],
+  "investors": [
+   "Luminar Ventures",
+   "Foundry Ventures",
+   "Ventures Together",
+   "Inovexus"
+  ],
+  "hq_country": "Sweden",
+  "source_url": "https://aifunding.me/companies/wilgot",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Elbic",
+  "website": null,
+  "description": "Keeps AI phone calls off US servers",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 3000000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "Repeat Ventures"
+  ],
+  "investors": [
+   "Rebel Fund",
+   "Y Combinator"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/elbic",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "IKKB",
+  "website": null,
+  "description": "Multi-currency business accounts for cross-border operations",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": 3000000,
+  "announced_on": "2026-11-26",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/ikkb-funding-round-seed-8db3aa",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Ares Intelligence",
+  "website": null,
+  "description": "No description in source",
+  "sectors": [
+   "other"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2900000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Creandum",
+   "Lakestar"
+  ],
+  "investors": [],
+  "hq_country": "United Kingdom",
+  "source_url": "https://blog.mean.ceo/startup-funding-announcements-news-november-2026/",
+  "source_name": "blog.mean.ceo",
+  "notes": "Date approximate (article window Oct 30 - Nov 2)."
+ },
+ {
+  "company": "Sequent",
+  "website": null,
+  "description": "Proving software safe using AI-found mathematics; founder ex-DeepMind",
+  "sectors": [
+   "software",
+   "ml_research"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2200000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "Frachtis",
+   "Metaplanet"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/sequent",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "Athena",
+  "website": null,
+  "description": "AI-native legal services platform for commercial real estate",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2500000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "a16z Speedrun"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/11/athena-raises-2-5m-in-pre-seed-fudging.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "QwikBuild",
+  "website": null,
+  "description": "AI platform for enterprise software and app building",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2300000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "Globalway"
+  ],
+  "investors": [
+   "Blume Ventures",
+   "DeVC",
+   "Marsshot"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/qwikbuild-raises-2-3m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "RhymeQ",
+  "website": null,
+  "description": "Abstraction layer platform improving quantum computing operations",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2200000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Ground State Ventures"
+  ],
+  "investors": [
+   "Vanagon Ventures",
+   "Plug and Play",
+   "Freiraum Ventures"
+  ],
+  "hq_country": "Germany",
+  "source_url": "https://www.finsmes.com/2026/10/rhymeq-raises-2-2m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Karlsruhe and Zurich. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Perry AI",
+  "website": null,
+  "description": "Automates legal work for private capital",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 2200000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Haatch"
+  ],
+  "investors": [
+   "Antler",
+   "Syncorp Ventures",
+   "Araya Ventures"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://nordic9.com/news/perry-ai-raised-a-22-million-seed-round-led-b/",
+  "source_name": "nordic9.com",
+  "notes": "aifunding.me dates it 2026-11-18."
+ },
+ {
+  "company": "Wrapped Health",
+  "website": null,
+  "description": "Infrastructure connecting clinical care with consumer health",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2100000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://blog.mean.ceo/startup-funding-announcements-news-november-2026/",
+  "source_name": "blog.mean.ceo",
+  "notes": null
+ },
+ {
+  "company": "TraceWeave",
+  "website": null,
+  "description": "On-device AI platform",
+  "sectors": [
+   "edge_ai"
+  ],
+  "stage": "seed",
+  "amount_usd": 2100000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [
+   "Mirae Asset Capital"
+  ],
+  "investors": [
+   "NAVER D2SF"
+  ],
+  "hq_country": "South Korea",
+  "source_url": "https://www.finsmes.com/2026/10/traceweave-raises-2-1m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "KRW 3B. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Banaraswala",
+  "website": null,
+  "description": "Quick-service restaurant formats with regional cuisine",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": 2000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [],
+  "investors": [
+   "Prax Impex"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/banaraswala-raises-2m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Marrow",
+  "website": null,
+  "description": "Insurance distribution infrastructure for AI agents",
+  "sectors": [
+   "fintech",
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 2000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "Insurtech Gateway"
+  ],
+  "investors": [
+   "Seed X",
+   "Leo Capital",
+   "Portfolio Ventures"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/11/marrow-raises-2m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "AI2Earn",
+  "website": null,
+  "description": "Distributed AI agent network offering AI sales squads",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 2000000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/ai2earn-funding-round-seed-c4b159",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Crimson Rose",
+  "website": null,
+  "description": "No description in source",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": 1500000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/crimson-rose-funding-round-084dd0",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "HapWare",
+  "website": null,
+  "description": "Haptic wearables for nonverbal communication",
+  "sectors": [
+   "hardware",
+   "sensors"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 1500000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "Adaptation Ventures"
+  ],
+  "investors": [
+   "Sidecut Ventures",
+   "Mines Venture Fund",
+   "Avesta Fund",
+   "The Pitch Fund"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/hapware-raises-1-5m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Vitalls",
+  "website": null,
+  "description": "AI-powered digital health passport platform",
+  "sectors": [
+   "medtech",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 1500000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [
+   "EST Growmore"
+  ],
+  "investors": [],
+  "hq_country": "United Arab Emirates",
+  "source_url": "https://www.finsmes.com/2026/10/vitalls-raises-1-5m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Option for additional $1M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "NoorNation",
+  "website": null,
+  "description": "Decentralized clean energy and water infrastructure; pay-per-use solar irrigation",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "seed",
+  "amount_usd": 1050000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [
+   "Linah Farms",
+   "Catalyst Fund",
+   "KBW Ventures"
+  ],
+  "hq_country": "Egypt",
+  "source_url": "https://www.finsmes.com/2026/10/noornation-raises-1-05m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Onto",
+  "website": null,
+  "description": "Customer-first travel platform",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 1000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Stargazer Fund"
+  ],
+  "investors": [
+   "White Venture Capital"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/onto-raises-1m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "LarpGPT",
+  "website": null,
+  "description": "Teen-founded startup",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 1000000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [
+   "Velocity",
+   "Afore Capital",
+   "Parable"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/larpgpt",
+  "source_name": "aifunding.me",
+  "notes": null
+ },
+ {
+  "company": "PinPoint Analytics",
+  "website": null,
+  "description": "AI platform for construction data management",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": 1000000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://app.fundz.net/fundings/pinpoint-analytics-funding-round-50b7ef",
+  "source_name": "fundz.net",
+  "notes": "Fundz listing; date may reflect filing date."
+ },
+ {
+  "company": "Solgram",
+  "website": null,
+  "description": "Online premium grocery platform",
+  "sectors": [
+   "other"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 1000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "DSG Consumer Partners",
+   "Saama Capital"
+  ],
+  "investors": [
+   "Kapil Chopra"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/11/solgram-raises-over-1m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "'Over $1M'. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Maasi",
+  "website": null,
+  "description": "Childcare startup",
+  "sectors": [
+   "other"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 630500,
+  "announced_on": "2026-10-28",
+  "lead_investors": [
+   "Better Capital"
+  ],
+  "investors": [
+   "Antler India",
+   "Rishikesh SR",
+   "Vaibhav Khandelwal"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/maasi-raises-usd-630k-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Doris Labs",
+  "website": null,
+  "description": "Semantic layer platform for go-to-market teams",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 600000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "Fuel Ventures"
+  ],
+  "investors": [
+   "Manchester Angels"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/10/doris-labs-raises-600k-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Tensrai",
+  "website": null,
+  "description": "Unified physical AI and autonomous robotics platform",
+  "sectors": [
+   "physical_ai",
+   "robotics"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 404000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "India Accelerator",
+   "Finvolve",
+   "Hyderabad Angels"
+  ],
+  "investors": [],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/tensrai-raises-approx-404k-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Approx. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Viridian Ingni Propulsion",
+  "website": null,
+  "description": "Electric motors and advanced propulsion systems",
+  "sectors": [
+   "hardware",
+   "energy"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 175000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "Inflection Point Ventures"
+  ],
+  "investors": [],
+  "hq_country": "India",
+  "source_url": "https://www.finsmes.com/2026/10/viridian-ingni-propulsion-raises-approx-175k-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Approx.; plus ~$64K non-dilutive grants. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Korben",
+  "website": null,
+  "description": "Profitable company building European control over robot AI",
+  "sectors": [
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [
+   "TIRESIAS Angels",
+   "Bpifrance"
+  ],
+  "hq_country": "France",
+  "source_url": "https://aifunding.me/companies/korben",
+  "source_name": "aifunding.me",
+  "notes": "EUR 10.2M."
+ },
+ {
+  "company": "Daisytuner",
+  "website": null,
+  "description": "Moving AI code off Nvidia hardware",
+  "sectors": [
+   "ai_infra",
+   "semiconductors"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "Elaia",
+   "LEA Ventures"
+  ],
+  "investors": [
+   "Amadeus APEX Technology Fund",
+   "Seedcamp"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/daisytuner",
+  "source_name": "aifunding.me",
+  "notes": "EUR 6M."
+ },
+ {
+  "company": "Mosaico",
+  "website": null,
+  "description": "Seed round (no description)",
+  "sectors": [
+   "other"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "United Ventures"
+  ],
+  "investors": [
+   "OpenOcean",
+   "Connect Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/mosai",
+  "source_name": "aifunding.me",
+  "notes": "EUR 7.5M."
+ },
+ {
+  "company": "Iconic",
+  "website": null,
+  "description": "AI operating system for large capital projects",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Peak Capital"
+  ],
+  "investors": [
+   "Bridford Group",
+   "Common Magic",
+   "Graduate Ventures",
+   "NP-Hard",
+   "Tiny.vc"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/iconic",
+  "source_name": "aifunding.me",
+  "notes": "EUR 9.1M."
+ },
+ {
+  "company": "Vetaion",
+  "website": null,
+  "description": "Automates control cabinet manufacturing",
+  "sectors": [
+   "hardware",
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Visionaries Club",
+   "UVC Partners"
+  ],
+  "investors": [
+   "2100 Ventures",
+   "Viessmann Generations Group"
+  ],
+  "hq_country": "Germany",
+  "source_url": "https://aifunding.me/companies/vetaion",
+  "source_name": "aifunding.me",
+  "notes": "EUR 5.7M."
+ },
+ {
+  "company": "Valeria",
+  "website": null,
+  "description": "AI payroll engine",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "BlackFin Capital Partners"
+  ],
+  "investors": [
+   "VentureFriends",
+   "Fortino Ventures",
+   "GoHub"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/valeria",
+  "source_name": "aifunding.me",
+  "notes": "EUR 5.5M."
+ },
+ {
+  "company": "Synature",
+  "website": null,
+  "description": "Turns animal sounds into biodiversity data",
+  "sectors": [
+   "sensors",
+   "ml_research"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-26",
+  "lead_investors": [
+   "Anais Ventures"
+  ],
+  "investors": [
+   "Bloom Foundation"
+  ],
+  "hq_country": "Switzerland",
+  "source_url": "https://aifunding.me/companies/synature",
+  "source_name": "aifunding.me",
+  "notes": "EUR 5.48M."
+ },
+ {
+  "company": "WaterSense",
+  "website": null,
+  "description": "Predicts water pollution 72 hours ahead",
+  "sectors": [
+   "sensors",
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-26",
+  "lead_investors": [
+   "b2venture",
+   "Movens Capital"
+  ],
+  "investors": [
+   "Vastpoint"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/watersense",
+  "source_name": "aifunding.me",
+  "notes": "EUR 5.75M."
+ },
+ {
+  "company": "CloudBackend",
+  "website": null,
+  "description": "Backend platform (no description)",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Svanberg Family Office"
+  ],
+  "investors": [
+   "M2 Asset Management"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/cloudbackend",
+  "source_name": "aifunding.me",
+  "notes": "EUR 6.6M."
+ },
+ {
+  "company": "Bleu Robotics",
+  "website": null,
+  "description": "Software and AI models for industrial humanoid robots",
+  "sectors": [
+   "humanoids",
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Contrarian Ventures",
+   "OVNI Capital"
+  ],
+  "investors": [
+   "Kvanted",
+   "WEPA Ventures",
+   "Motier Ventures",
+   "Charlie Songhurst"
+  ],
+  "hq_country": "France",
+  "source_url": "https://www.finsmes.com/2026/10/bleu-robotics-raises-e5m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 5M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Ambio",
+  "website": null,
+  "description": "AI-native procurement and quality platform for recycled plastics",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-16",
+  "lead_investors": [
+   "b2venture"
+  ],
+  "investors": [
+   "Lifeline Ventures",
+   "Montis"
+  ],
+  "hq_country": "Finland",
+  "source_url": "https://www.finsmes.com/2026/10/ambio-raises-e5-1m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 5.1M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Stoa (Construction AI)",
+  "website": null,
+  "description": "AI for construction sites",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "Lifeline Ventures"
+  ],
+  "investors": [
+   "Illusian",
+   "Wave Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/stoabuild",
+  "source_name": "aifunding.me",
+  "notes": "EUR 3.5M."
+ },
+ {
+  "company": "Artiso AI",
+  "website": null,
+  "description": "Operating system for the fashion industry",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "Criteria Venture Tech"
+  ],
+  "investors": [
+   "Swanlaab Venture Factory",
+   "Bynd Venture Capital"
+  ],
+  "hq_country": "Spain",
+  "source_url": "https://www.finsmes.com/2026/10/artiso-ai-raises-over-e3m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Over EUR 3M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Permut",
+  "website": null,
+  "description": "Conversational AI as a revenue driver for brands",
+  "sectors": [
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "Next Tier Ventures"
+  ],
+  "investors": [
+   "Masia",
+   "Decelera",
+   "Secways",
+   "Cleo Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/permut",
+  "source_name": "aifunding.me",
+  "notes": "EUR 3M."
+ },
+ {
+  "company": "Treat",
+  "website": null,
+  "description": "AI healthtech",
+  "sectors": [
+   "medtech",
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "byFounders",
+   "Illusian"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/treat",
+  "source_name": "aifunding.me",
+  "notes": "EUR 3M."
+ },
+ {
+  "company": "Zero Industries",
+  "website": null,
+  "description": "Drones that fly without GPS",
+  "sectors": [
+   "drones",
+   "autonomy"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-12-02",
+  "lead_investors": [
+   "Expeditions"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/zero-industries",
+  "source_name": "aifunding.me",
+  "notes": "EUR 3.2M."
+ },
+ {
+  "company": "CyberKord",
+  "website": null,
+  "description": "AI platform automating IT and cybersecurity operations",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "360 Capital"
+  ],
+  "investors": [
+   "Plus Partners",
+   "Addendum Capital",
+   "Vento"
+  ],
+  "hq_country": "Italy",
+  "source_url": "https://www.finsmes.com/2026/11/cyberkord-raises-e2-7m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 2.7M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Intelliprove",
+  "website": null,
+  "description": "Turns any camera into a health sensor",
+  "sectors": [
+   "sensors",
+   "medtech"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Miles Ahead"
+  ],
+  "investors": [
+   "Wit-Gele Kruis",
+   "imec.istart"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/intelliprove",
+  "source_name": "aifunding.me",
+  "notes": "EUR 2.7M."
+ },
+ {
+  "company": "Fault Line",
+  "website": null,
+  "description": "Cybersecurity-style protection for clinical AI",
+  "sectors": [
+   "software",
+   "medtech"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "Concept Ventures",
+   "Frontline Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/fault-line",
+  "source_name": "aifunding.me",
+  "notes": "GBP 2.3M."
+ },
+ {
+  "company": "Verlo",
+  "website": null,
+  "description": "AI operating system for wealth managers",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "Staircase Ventures"
+  ],
+  "investors": [
+   "Pelorus VC"
+  ],
+  "hq_country": "Canada",
+  "source_url": "https://aifunding.me/companies/verlo",
+  "source_name": "aifunding.me",
+  "notes": "CAD 4.5M; Canada inferred from currency/investors, not stated."
+ },
+ {
+  "company": "Rise Automation",
+  "website": null,
+  "description": "Automating homebuilding",
+  "sectors": [
+   "robotics",
+   "other"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [
+   "BDC Capital",
+   "Developer Capital",
+   "Cycle Momentum"
+  ],
+  "hq_country": "Canada",
+  "source_url": "https://aifunding.me/companies/rise-automation",
+  "source_name": "aifunding.me",
+  "notes": "CAD 2.4M; Canada inferred."
+ },
+ {
+  "company": "Silvia Bio",
+  "website": null,
+  "description": "Biotech platform for mammalian cell performance in bioproduction",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-15",
+  "lead_investors": [
+   "Northern Gritstone"
+  ],
+  "investors": [
+   "Parkwalk Northern Universities Venture Fund",
+   "UK Innovation and Science Seed Fund",
+   "Wren Capital"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.finsmes.com/2026/10/silvia-bio-raises-3m-in-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "GBP 3M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Talky Labs",
+  "website": null,
+  "description": "AI-powered autonomous accounting platform",
+  "sectors": [
+   "software",
+   "fintech"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-04",
+  "lead_investors": [],
+  "investors": [
+   "HelloWorld",
+   "Silence VC",
+   "Motive Force",
+   "Aera Capital"
+  ],
+  "hq_country": "Spain",
+  "source_url": "https://www.finsmes.com/2026/11/talky-labs-raises-e1-5m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 1.5M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Cortas",
+  "website": null,
+  "description": "Proptech startup",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-27",
+  "lead_investors": [],
+  "investors": [
+   "PSV Tech",
+   "JRNY Capital",
+   "EIFO",
+   "Tore Harritshoj"
+  ],
+  "hq_country": "Denmark",
+  "source_url": "https://www.finsmes.com/2026/10/cortas-raises-approx-e1-47m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "About EUR 1.47M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Vuse XR",
+  "website": null,
+  "description": "Enterprise mixed-reality training software",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "IACD"
+  ],
+  "investors": [],
+  "hq_country": "Germany",
+  "source_url": "https://www.finsmes.com/2026/10/vuse-xr-raises-e1-2m-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 1.2M. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "KineDB",
+  "website": null,
+  "description": "Database technology company",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Superhero Capital"
+  ],
+  "investors": [
+   "NGL Ventures"
+  ],
+  "hq_country": "Denmark",
+  "source_url": "https://www.finsmes.com/2026/10/kinedb-raises-e850k-in-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "EUR 850K; mean.ceo reports $947K. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Reversa",
+  "website": null,
+  "description": "AI agents for regulatory processes",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "Itnig"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/reversa",
+  "source_name": "aifunding.me",
+  "notes": "EUR 750K."
+ },
+ {
+  "company": "Now Vision",
+  "website": null,
+  "description": "AI construction site monitoring",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Techshop"
+  ],
+  "investors": [
+   "CDP Venture Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/now-vision",
+  "source_name": "aifunding.me",
+  "notes": "EUR 2M."
+ },
+ {
+  "company": "Raison",
+  "website": null,
+  "description": "Measurable business value from AI adoption",
+  "sectors": [
+   "software"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-12-02",
+  "lead_investors": [
+   "360 Capital"
+  ],
+  "investors": [
+   "Alexandre Fretti",
+   "Francis Lelong",
+   "Yann Lechelle"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifunding.me/companies/raison",
+  "source_name": "aifunding.me",
+  "notes": "EUR 2M."
+ },
+ {
+  "company": "AIsa",
+  "website": null,
+  "description": "Resource and transaction network for enterprise AI agents",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-16",
+  "lead_investors": [],
+  "investors": [
+   "Tether",
+   "HIVEN"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.finsmes.com/2026/10/aisa-closes-seed-extension-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Seed extension, amount undisclosed. Date is the Raise Track newsletter date, not a stated announcement date."
+ },
+ {
+  "company": "Talent Nation",
+  "website": null,
+  "description": "Edtech scaling operational training across Africa",
+  "sectors": [
+   "other"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [
+   "Enza Capital",
+   "LocalGlobe",
+   "Future Africa",
+   "Kaleo Ventures"
+  ],
+  "hq_country": "Nigeria",
+  "source_url": "https://www.finsmes.com/2026/10/talent-nation-raises-pre-seed-funding.html",
+  "source_name": "Raise Track (via finsmes.com)",
+  "notes": "Undisclosed amount. Date is the Raise Track newsletter date, not a stated announcement date."
+ }
+]

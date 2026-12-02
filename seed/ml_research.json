@@ -1,0 +1,1454 @@
+[
+ {
+  "company": "Volantis",
+  "website": null,
+  "description": "Photonic links between AI compute and memory for inference systems",
+  "sectors": [
+   "ai_infra",
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 88000000.0,
+  "announced_on": "2026-10-01",
+  "lead_investors": [
+   "Lachy Groom",
+   "Abstract Ventures"
+  ],
+  "investors": [
+   "Lachy Groom",
+   "Abstract Ventures",
+   "John Doerr",
+   "Susa Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "GMI Cloud",
+  "website": null,
+  "description": "GPU cloud for AI training and inference on Nvidia systems",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_b",
+  "amount_usd": 223000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "ARCHIV"
+  ],
+  "investors": [
+   "ARCHIV",
+   "Nvidia",
+   "Trend Micro",
+   "KT Corporation"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated. Plus $445M credit facility led by CTBC; Crunchbase headline total $668M."
+ },
+ {
+  "company": "General Intuition",
+  "website": null,
+  "description": "Action and world models trained on gameplay video from Medal",
+  "sectors": [
+   "foundation_models",
+   "ml_research",
+   "physical_ai"
+  ],
+  "stage": "unknown",
+  "amount_usd": 220000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Valor Equity Partners",
+   "Atreides Management"
+  ],
+  "investors": [
+   "Valor Equity Partners",
+   "Atreides Management",
+   "Seven Seven Six",
+   "Point72",
+   "Khosla Ventures",
+   "General Catalyst"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated. Valuation $6.2B."
+ },
+ {
+  "company": "CScale",
+  "website": null,
+  "description": "Optical interconnect for AI scale-up networking in data centers",
+  "sectors": [
+   "ai_infra",
+   "semiconductors"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 145000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Atreides Management",
+   "Valor Equity Partners",
+   "Premji Invest"
+  ],
+  "investors": [
+   "Nvidia",
+   "Intel Capital",
+   "Sutter Hill Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated."
+ },
+ {
+  "company": "Clockwork.io",
+  "website": null,
+  "description": "Fault-tolerance software that keeps GPU training jobs running through failures",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "unknown",
+  "amount_usd": 31000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Premji Invest",
+   "Wing Ventures",
+   "Seligman Ventures"
+  ],
+  "investors": [
+   "NEA",
+   "e& Capital"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated. Total funding $73M."
+ },
+ {
+  "company": "Instinct",
+  "website": null,
+  "description": "Personal AI agent that books travel, orders groceries and cancels subscriptions by text",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 1000000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Sequoia Capital",
+   "Benchmark",
+   "Coatue"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Benchmark",
+   "Coatue"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated. Series C at $10B valuation; Crunchbase roundup dated Oct 2."
+ },
+ {
+  "company": "SiMa.ai",
+  "website": null,
+  "description": "Low-power chips and software for physical AI in robots, cars and drones",
+  "sectors": [
+   "semiconductors",
+   "edge_ai",
+   "physical_ai"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 150000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Fidelity",
+   "Amplify Partners"
+  ],
+  "investors": [
+   "AllianceBernstein",
+   "Baron Capital",
+   "J.P. Morgan"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced in week Sep 28-Oct 5 2026; exact date not stated. Series C, $1.45B valuation."
+ },
+ {
+  "company": "TypeSafe AI",
+  "website": null,
+  "description": "Builds Jev, a model that returns typed answers for software to use",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "series_a",
+  "amount_usd": 870000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Sequoia Capital",
+   "DCVC"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 6-12 2026; $7.5B valuation. Emerged from stealth Sep 15 with $40M seed led by DCVC."
+ },
+ {
+  "company": "Manus",
+  "website": null,
+  "description": "AI agents and app-building tools for consumers and businesses",
+  "sectors": [
+   "software",
+   "foundation_models"
+  ],
+  "stage": "unknown",
+  "amount_usd": 500000000.0,
+  "announced_on": "2026-10-08",
+  "lead_investors": [
+   "Boyu Capital",
+   "IDG Capital"
+  ],
+  "investors": [
+   "Boyu Capital",
+   "IDG Capital",
+   "Tencent",
+   "HSG",
+   "ZhenFund"
+  ],
+  "hq_country": "Singapore",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "'More than $500M'; round stage not disclosed; first round since Meta acquisition was unwound. TechCrunch dated Oct 8."
+ },
+ {
+  "company": "Vinci",
+  "website": null,
+  "description": "AI physics simulation for chip and hardware design",
+  "sectors": [
+   "ml_research",
+   "ai_infra",
+   "semiconductors"
+  ],
+  "stage": "series_b",
+  "amount_usd": 250000000.0,
+  "announced_on": "2026-10-06",
+  "lead_investors": [
+   "Advent",
+   "Temasek",
+   "Xora"
+  ],
+  "investors": [
+   "AMD Ventures",
+   "Eclipse",
+   "Khosla Ventures",
+   "Madrona"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "$1.5B valuation. Date from techstartups Oct 6 daily."
+ },
+ {
+  "company": "Arena",
+  "website": null,
+  "description": "Crowdsourced platform that ranks and evaluates AI models",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 200000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Lightspeed",
+   "Khosla Ventures"
+  ],
+  "investors": [
+   "Salesforce Ventures",
+   "Dell Technologies Capital",
+   "Andreessen Horowitz",
+   "Felicis"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 6-12 2026; $3.1B valuation."
+ },
+ {
+  "company": "Nous Research",
+  "website": null,
+  "description": "Open-source Hermes agent and models, business version in development",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "series_b",
+  "amount_usd": 90000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Robot Ventures"
+  ],
+  "investors": [
+   "Nvidia",
+   "M12",
+   "Samsung",
+   "Union Square Ventures",
+   "Y Combinator",
+   "Menlo Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 6-12 2026; $1.5B valuation per WSJ report."
+ },
+ {
+  "company": "Rivercell",
+  "website": null,
+  "description": "Automated wet lab and AI model predicting how human cells respond to drugs",
+  "sectors": [
+   "biotech",
+   "ml_research"
+  ],
+  "stage": "seed",
+  "amount_usd": 25000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "HV Capital"
+  ],
+  "investors": [
+   "HV Capital",
+   "HCVC",
+   "Alven",
+   "Bpifrance Digital Venture"
+  ],
+  "hq_country": "France",
+  "source_url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 6-12 2026."
+ },
+ {
+  "company": "Tenstorrent",
+  "website": null,
+  "description": "RISC-V AI chips, Galaxy servers and licensable chip designs",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 1500000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Trace Capital",
+   "Innovation X"
+  ],
+  "investors": [
+   "ARK Invest",
+   "Fidelity",
+   "Morgan Stanley",
+   "T. Rowe Price",
+   "Sandisk"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 19-25 2026; Series E, $6.2B post-money."
+ },
+ {
+  "company": "Flapping Airplanes",
+  "website": null,
+  "description": "AI research lab training models with less data and compute",
+  "sectors": [
+   "ml_research",
+   "foundation_models"
+  ],
+  "stage": "series_a",
+  "amount_usd": 1000000000.0,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Index Ventures",
+   "Lux Capital"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "GV",
+   "Kleiner Perkins",
+   "Nvidia"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "$6B valuation; earlier $180M seed in Jan 2026 at $1.5B. Date per techstartups Oct 22 daily listed in source."
+ },
+ {
+  "company": "Dream Labs",
+  "website": null,
+  "description": "Robot foundation model offered through a public API",
+  "sectors": [
+   "foundation_models",
+   "physical_ai",
+   "robotics"
+  ],
+  "stage": "seed",
+  "amount_usd": 90000000.0,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "B Capital"
+  ],
+  "investors": [
+   "B Capital",
+   "Kindred Ventures",
+   "A.Capital",
+   "Unusual Ventures",
+   "Wing VC"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Founded by former Nvidia robotics researchers; emerged from stealth Oct 19."
+ },
+ {
+  "company": "Blacksmith",
+  "website": null,
+  "description": "Build and test infrastructure for AI-written code",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 66000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Sequoia Capital"
+  ],
+  "investors": [
+   "Premji Invest",
+   "Peak XV",
+   "GV",
+   "Y Combinator"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 19-25 2026; Series C, $1B valuation."
+ },
+ {
+  "company": "Daytona",
+  "website": null,
+  "description": "Sandboxed computers where AI agents run code",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 60000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "FirstMark Growth"
+  ],
+  "investors": [
+   "Qualcomm Ventures",
+   "Samsung Next",
+   "Okta Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 19-25 2026; $1B valuation; total raised $91M."
+ },
+ {
+  "company": "Maxinsights",
+  "website": null,
+  "description": "First-person video data for training robots",
+  "sectors": [
+   "ai_infra",
+   "physical_ai"
+  ],
+  "stage": "seed",
+  "amount_usd": 30000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Peak XV"
+  ],
+  "investors": [
+   "Tola Capital",
+   "South Park Commons",
+   "Alumni Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 19-25 2026."
+ },
+ {
+  "company": "Enact Intelligence",
+  "website": null,
+  "description": "Robot control models that sense force and touch",
+  "sectors": [
+   "physical_ai",
+   "ml_research",
+   "robotics"
+  ],
+  "stage": "pre_seed",
+  "amount_usd": 30000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Redalpine",
+   "Notion Capital",
+   "Firstminute Capital"
+  ],
+  "investors": [
+   "Redalpine",
+   "Notion Capital",
+   "Firstminute Capital",
+   "Yann LeCun",
+   "Arthur Mensch",
+   "Thomas Wolf"
+  ],
+  "hq_country": "Switzerland",
+  "source_url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Announced week of Oct 19-25 2026; angels listed."
+ },
+ {
+  "company": "FuriosaAI",
+  "website": null,
+  "description": "AI inference chips (RNGD) for data centers",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 620000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Korea National Growth Fund",
+   "Infinitum"
+  ],
+  "investors": [
+   "Jericho Capital",
+   "Worldline Capital",
+   "Cisco Investments",
+   "Kakao Investment"
+  ],
+  "hq_country": "South Korea",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series D, KRW 820B, ~$2.9B post-money. Announced week of Oct 26-Nov 1 2026."
+ },
+ {
+  "company": "Dulo",
+  "website": null,
+  "description": "Foundation models for hardware engineering design",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "seed",
+  "amount_usd": 130000000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Eric Schmidt",
+   "John Doerr",
+   "DST Global",
+   "Construct Capital",
+   "Lowercarbon Capital"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Lead not disclosed. Announced week of Oct 26-Nov 1 2026."
+ },
+ {
+  "company": "General Compute",
+  "website": null,
+  "description": "Inference cloud built on Cerebras, SambaNova and Positron chips",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-10-27",
+  "lead_investors": [
+   "Blackbird Ventures",
+   "Abstract Ventures"
+  ],
+  "investors": [
+   "Fuse Venture Partners",
+   "Village Global"
+  ],
+  "hq_country": "US",
+  "source_url": "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
+  "source_name": "TechCrunch",
+  "notes": "$800M post-money reported."
+ },
+ {
+  "company": "Nano-core Chip",
+  "website": null,
+  "description": "AI inference chips using near-memory and in-memory computing",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 150000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "JianTou Investment"
+  ],
+  "investors": [
+   "Hangzhou Capital",
+   "Kaitai Capital"
+  ],
+  "hq_country": "China",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series C2, RMB 1B+ (~$150M). Announced week of Oct 26-Nov 1 2026."
+ },
+ {
+  "company": "Machenta",
+  "website": null,
+  "description": "Robot model that learns a task from one demonstration",
+  "sectors": [
+   "foundation_models",
+   "physical_ai",
+   "robotics"
+  ],
+  "stage": "seed",
+  "amount_usd": 40000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Creandum",
+   "Union Square Ventures"
+  ],
+  "investors": [
+   "Creandum",
+   "Union Square Ventures"
+  ],
+  "hq_country": "UK",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "notes": "~GBP 30M. Announced week of Oct 26-Nov 1 2026."
+ },
+ {
+  "company": "Cohere",
+  "website": null,
+  "description": "Enterprise and sovereign AI models and agents",
+  "sectors": [
+   "foundation_models"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [
+   "Schwarz Group"
+  ],
+  "investors": [
+   "Government of Canada",
+   "Nvidia",
+   "Bell Ventures",
+   "Bullhound Capital"
+  ],
+  "hq_country": "Canada",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series E initial close; amount undisclosed (target C$7B); valuation target C$35.7B. Announced week of Oct 26-Nov 1 2026."
+ },
+ {
+  "company": "Applied Compute",
+  "website": null,
+  "description": "Cloud platform for training LLMs and running inference with an ML research team",
+  "sectors": [
+   "ai_infra",
+   "ml_research"
+  ],
+  "stage": "unknown",
+  "amount_usd": 350000000.0,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Elad Gil"
+  ],
+  "investors": [
+   "Nvidia",
+   "Shopify Ventures",
+   "HubSpot Ventures"
+  ],
+  "hq_country": "US",
+  "source_url": "https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/",
+  "source_name": "SiliconANGLE",
+  "notes": "$3.25B valuation; ARR above $100M; round stage not stated."
+ },
+ {
+  "company": "Trajectory",
+  "website": null,
+  "description": "Makes AI model training accessible to nontechnical experts",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "unknown",
+  "amount_usd": 45000000.0,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/",
+  "source_name": "TechCrunch",
+  "notes": "Only headline seen; stage and investors not retrieved."
+ },
+ {
+  "company": "Fal",
+  "website": null,
+  "description": "Generative media inference platform",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 1300000000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "US",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Series F, $16B valuation. Listed as hardware & semiconductors by source."
+ },
+ {
+  "company": "Traversal",
+  "website": null,
+  "description": "AI SRE agents that investigate production incidents",
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "stage": "series_b",
+  "amount_usd": 120000000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-9-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Date per aifundingtracker Nov 9 note; investors not retrieved."
+ },
+ {
+  "company": "Sand.ai",
+  "website": null,
+  "description": "Video generation AI models",
+  "sectors": [
+   "foundation_models"
+  ],
+  "stage": "series_a",
+  "amount_usd": 200000000.0,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-9-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series A+; HQ and investors not retrieved."
+ },
+ {
+  "company": "OpenAI",
+  "website": null,
+  "description": "Frontier AI lab (GPT models, ChatGPT)",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "growth",
+  "amount_usd": 11000000000.0,
+  "announced_on": "2026-11-06",
+  "lead_investors": [
+   "SoftBank",
+   "MGX"
+  ],
+  "investors": [
+   "SoftBank",
+   "MGX"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-today/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Open round, first close; $1.25T valuation; could reach ~$20B (Bloomberg)."
+ },
+ {
+  "company": "Mercor",
+  "website": null,
+  "description": "Supplies domain experts who train and evaluate AI models",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 750000000.0,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [
+   "Benchmark",
+   "General Catalyst",
+   "Felicis",
+   "Nvidia",
+   "Salesforce",
+   "Zoom"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series D at $20B; includes employee tender of undisclosed size."
+ },
+ {
+  "company": "Fractile",
+  "website": null,
+  "description": "Designs chips for AI inference that keep data on the chip",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 720000000.0,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Thrive Capital",
+   "Founders Fund",
+   "Lightspeed",
+   "Redpoint"
+  ],
+  "investors": [
+   "CapitalG",
+   "UK Sovereign AI Fund",
+   "British Business Bank"
+  ],
+  "hq_country": "UK",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series C GBP 500M+ (~$720M per Reuters); valuation over GBP 5B."
+ },
+ {
+  "company": "Torus",
+  "website": null,
+  "description": "Container-sized units pairing batteries with AI inference computing",
+  "sectors": [
+   "ai_infra",
+   "energy"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 500000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Magnetar"
+  ],
+  "investors": [
+   "Iconiq Capital",
+   "Origin Ventures",
+   "Trinity Capital"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Series C; Utah-based."
+ },
+ {
+  "company": "Tendrils Compute",
+  "website": null,
+  "description": "Massively parallel processors and a companion programming language",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 30000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Benchmark"
+  ],
+  "investors": [
+   "Visionaries Club",
+   "UK Sovereign AI Fund",
+   "Conviction"
+  ],
+  "hq_country": "UK",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Graphon Labs",
+  "website": null,
+  "description": "Persistent memory layer for AI agents across documents, video and images",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 35000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "RRE Ventures"
+  ],
+  "investors": [
+   "HP",
+   "Energy Impact Partners",
+   "Hitachi Ventures",
+   "Gaia VC"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Plurai",
+  "website": null,
+  "description": "Digital twins and synthetic data to post-train small models for enterprise agents",
+  "sectors": [
+   "ai_infra",
+   "ml_research"
+  ],
+  "stage": "seed",
+  "amount_usd": 13000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Team8"
+  ],
+  "investors": [
+   "U&I",
+   "Velocity",
+   "Mercer"
+  ],
+  "hq_country": null,
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Bay",
+  "website": null,
+  "description": "Monitors and blocks risky actions taken by AI agents",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 37000000.0,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Battery Ventures"
+  ],
+  "investors": [
+   "M12",
+   "Micron Ventures"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Mirendil",
+  "website": null,
+  "description": "Frontier AI lab building systems for AI R&D, founded by ex-Anthropic and Google researchers",
+  "sectors": [
+   "ml_research",
+   "foundation_models"
+  ],
+  "stage": "series_a",
+  "amount_usd": 1000000000.0,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "Kleiner Perkins",
+   "Clearlake Capital"
+  ],
+  "investors": [
+   "Kleiner Perkins",
+   "Clearlake Capital",
+   "Andreessen Horowitz",
+   "Nvidia"
+  ],
+  "hq_country": "US",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Reported $5B valuation; earlier $200M seed in June 2026 (a16z, Kleiner Perkins). Work Insiders lists Nov 13; other source says Nov 12."
+ },
+ {
+  "company": "Isomorphic Labs",
+  "website": null,
+  "description": "AI drug discovery lab (DeepMind spinout)",
+  "sectors": [
+   "ml_research",
+   "biotech"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 5000000000.0,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Greenoaks",
+   "Sequoia Capital"
+  ],
+  "investors": [
+   "Greenoaks",
+   "Sequoia Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Series C; HQ not stated in source."
+ },
+ {
+  "company": "DeepSeek",
+  "website": null,
+  "description": "Chinese frontier open-weight model lab",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "unknown",
+  "amount_usd": 15000000000.0,
+  "announced_on": "2026-11-20",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-20-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "About 100B yuan (~$15B) reported; not confirmed by company per tracker. Stage and investors not retrieved."
+ },
+ {
+  "company": "Everful",
+  "website": null,
+  "description": "AI infrastructure layer for global commerce",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 48500000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.prnewswire.com/news-releases/everful-raises-48-5-million-series-a-to-build-the-ai-infrastructure-layer-for-global-commerce-302945927.html",
+  "source_name": "PR Newswire",
+  "notes": "Announced between Nov 18-20 per tracker."
+ },
+ {
+  "company": "Genesis AI",
+  "website": null,
+  "description": "Foundation model for human-level dexterity in general-purpose robots",
+  "sectors": [
+   "foundation_models",
+   "physical_ai",
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 500000000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+  "source_name": "PR Newswire",
+  "notes": "$3.5B valuation; announce date not retrieved (appeared in Oct-Dec window search)."
+ },
+ {
+  "company": "Marlowe",
+  "website": null,
+  "description": "Data centers for AI inference using Etched and AMD chips",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "seed",
+  "amount_usd": 277000000.0,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Bessemer",
+   "Altimeter",
+   "Atreides",
+   "Valor",
+   "Eclipse",
+   "Henry Kravis",
+   "Dara Khosrowshahi",
+   "Aaron Levie"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-23-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "$1.15B valuation; founded May 2026."
+ },
+ {
+  "company": "Agon",
+  "website": null,
+  "description": "Simulated battlefields to train and test defence AI",
+  "sectors": [
+   "ml_research",
+   "defense",
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 70000000.0,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Northzone"
+  ],
+  "investors": [
+   "Lakestar",
+   "XYZ",
+   "Lux Capital",
+   "Global Founders Capital",
+   "Speedinvest",
+   "UK Sovereign AI Fund",
+   "NSSIF"
+  ],
+  "hq_country": "UK",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-23-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "$450M valuation."
+ },
+ {
+  "company": "Zipher",
+  "website": null,
+  "description": "AI agents that run enterprise data workloads",
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 53000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "TLV Partners"
+  ],
+  "investors": [
+   "Maor Investments",
+   "Glilot Capital Partners"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-24-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Combined seed and Series A."
+ },
+ {
+  "company": "Leash Biosciences",
+  "website": null,
+  "description": "Training environments for scientific AI agents, starting with chemistry and biology",
+  "sectors": [
+   "ml_research",
+   "biotech"
+  ],
+  "stage": "unknown",
+  "amount_usd": 11000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "Innovation Endeavors",
+   "Insight Partners"
+  ],
+  "investors": [
+   "Innovation Endeavors",
+   "Insight Partners"
+  ],
+  "hq_country": "US",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-24-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Epochal",
+  "website": null,
+  "description": "Helps developers train predictive AI models",
+  "sectors": [
+   "ai_infra",
+   "ml_research"
+  ],
+  "stage": "unknown",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://valueaddvc.com/rankings/this-week",
+  "source_name": "ValueAddVC",
+  "notes": "Per tracker this is a $100M personal investment from co-founder Zhang (Bloomberg), not a venture round."
+ },
+ {
+  "company": "Altair Semiconductor",
+  "website": null,
+  "description": "Low-power cellular modem chips for edge AI devices",
+  "sectors": [
+   "semiconductors",
+   "edge_ai"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-11-26",
+  "lead_investors": [
+   "Maverick Silicon"
+  ],
+  "investors": [
+   "Pitango"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-26-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": null
+ },
+ {
+  "company": "Korben",
+  "website": null,
+  "description": "Robot brains for Europe",
+  "sectors": [
+   "physical_ai",
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "France",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "EUR 10.2M seed."
+ },
+ {
+  "company": "PhotonicX AI",
+  "website": null,
+  "description": "Optical chips for AI",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 21800000.0,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "$266M valuation."
+ },
+ {
+  "company": "Yingwei Innovation",
+  "website": null,
+  "description": "Edge AI chips",
+  "sectors": [
+   "semiconductors",
+   "edge_ai"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 150000000.0,
+  "announced_on": "2026-11-29",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Nuvacore",
+  "website": null,
+  "description": "Next-generation CPUs for AI data centers",
+  "sectors": [
+   "semiconductors",
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 200000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Coatue"
+  ],
+  "investors": [
+   "Coatue",
+   "Arm"
+  ],
+  "hq_country": "US",
+  "source_url": "https://valueaddvc.com/rankings/this-week",
+  "source_name": "ValueAddVC",
+  "notes": "$2.2B valuation (Reuters via Work Insiders)."
+ },
+ {
+  "company": "D-Robotics",
+  "website": null,
+  "description": "Robotics AI chips and platforms",
+  "sectors": [
+   "semiconductors",
+   "physical_ai",
+   "robotics"
+  ],
+  "stage": "series_c_plus",
+  "amount_usd": 400000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Kailian Capital",
+   "Mirae Asset"
+  ],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Vuon",
+  "website": null,
+  "description": "Tools to control AI agents",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "unknown",
+  "amount_usd": 10000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "OpenAI",
+   "Nat Friedman"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Alike",
+  "website": null,
+  "description": "Coordinates AI coding agents",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "unknown",
+  "amount_usd": 5500000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Andreessen Horowitz",
+   "Heartcore Capital"
+  ],
+  "hq_country": "UK",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Granite",
+  "website": null,
+  "description": "European AI infrastructure",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "EIFO"
+  ],
+  "investors": [
+   "EIFO"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "EUR 1.5M backing from EIFO."
+ },
+ {
+  "company": "SynapX",
+  "website": null,
+  "description": "Dexterous robot hands paired with an AI model",
+  "sectors": [
+   "physical_ai",
+   "robotics",
+   "foundation_models"
+  ],
+  "stage": "unknown",
+  "amount_usd": 28000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [
+   "Midea"
+  ],
+  "hq_country": "China",
+  "source_url": "https://aifundingtracker.com/ai-funding-news-november-24-2026/",
+  "source_name": "aifundingtracker.com",
+  "notes": "Several hundred million yuan reported; ~$28M+ is tracker estimate at RMB 200M; exact amount undisclosed."
+ },
+ {
+  "company": "Humyn Labs",
+  "website": null,
+  "description": "Physical AI research and deployment startup",
+  "sectors": [
+   "physical_ai",
+   "ml_research"
+  ],
+  "stage": "series_a",
+  "amount_usd": 47000000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.google.com/search?q=Humyn+Labs+Series+A",
+  "source_name": "Firecrawl news search",
+  "notes": "Date not stated in snippet (reported ~2 weeks before Dec 2); no direct article URL retrieved."
+ },
+ {
+  "company": "Soket AI",
+  "website": null,
+  "description": "Bengaluru AI research lab building Indian-language models",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "stage": "seed",
+  "amount_usd": 27000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "IndiaAI Mission"
+  ],
+  "investors": [
+   "Bajaj"
+  ],
+  "hq_country": "India",
+  "source_url": "https://www.google.com/search?q=Soket+AI+27+million+seed",
+  "source_name": "Firecrawl news search",
+  "notes": "Reported ~Dec 1 2026; no direct article URL retrieved."
+ },
+ {
+  "company": "Daisytuner",
+  "website": null,
+  "description": "AI efficiency software across every chip",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [
+   "Elaia",
+   "LEA Ventures"
+  ],
+  "investors": [
+   "Elaia",
+   "LEA Ventures"
+  ],
+  "hq_country": "Germany",
+  "source_url": "https://www.google.com/search?q=Daisytuner+seed",
+  "source_name": "Firecrawl news search",
+  "notes": "EUR 6M seed; date approx mid-Nov 2026, no direct URL retrieved."
+ }
+]

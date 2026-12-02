@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funding Radar</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #171a21; --line: #262a33; --ink: #e8eaed; --mute: #8b93a1;
+    --accent: #6ea8fe; --good: #4cc38a; --warn: #e5b454;
+    --pre: #a78bfa; --seed: #4cc38a; --a: #6ea8fe; --b: #f0883e; --late: #8b93a1;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f7f7f8; --panel: #fff; --line: #e4e6ea; --ink: #16181d; --mute: #6b7280; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+  header { display: flex; align-items: baseline; gap: 16px; padding: 18px 24px 6px; flex-wrap: wrap; }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--mute); font-size: 12.5px; }
+  .wrap { padding: 8px 24px 40px; max-width: 1500px; margin: 0 auto; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 10px 0 14px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .kpi .v { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .kpi .l { color: var(--mute); font-size: 12px; }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; background: var(--panel); border: 1px solid var(--line);
+         border-radius: 10px; padding: 10px; position: sticky; top: 0; z-index: 2; }
+  input, select, button { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 6px 9px; }
+  input[type=search] { min-width: 220px; flex: 1; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; border-radius: 0; background: transparent; padding: 6px 10px; cursor: pointer; color: var(--mute); }
+  .seg button.on { background: var(--accent); color: #fff; }
+  .chips button { cursor: pointer; }
+  .chips button.on { border-color: var(--accent); color: var(--accent); }
+  .grid { display: grid; grid-template-columns: 1fr 320px; gap: 14px; margin-top: 14px; }
+  @media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; color: var(--mute); font-weight: 600; cursor: pointer; user-select: none; white-space: nowrap; position: sticky; top: 58px; background: var(--panel); }
+  tr.r:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .co { font-weight: 600; }
+  .co a { color: inherit; text-decoration: none; }
+  .co a:hover { text-decoration: underline; }
+  .desc { color: var(--mute); font-size: 12.5px; max-width: 520px; }
+  .stage { font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 999px; white-space: nowrap; border: 1px solid currentColor; }
+  .s-pre_seed { color: var(--pre); } .s-seed { color: var(--seed); } .s-series_a { color: var(--a); } .s-series_b { color: var(--b); }
+  .s-series_c_plus, .s-growth, .s-grant, .s-debt, .s-unknown { color: var(--late); }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; margin: 2px 3px 0 0; border-radius: 5px; background: color-mix(in srgb, var(--mute) 16%, transparent); color: var(--mute); }
+  .focus { width: 46px; height: 6px; border-radius: 3px; background: var(--line); position: relative; display: inline-block; vertical-align: middle; }
+  .focus i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--good); }
+  .inv { font-size: 12.5px; max-width: 260px; }
+  .src a { color: var(--accent); font-size: 12px; text-decoration: none; margin-right: 6px; }
+  .star { cursor: pointer; color: var(--mute); background: none; border: 0; font-size: 16px; padding: 0; }
+  .star.on { color: var(--warn); }
+  .side h3 { font-size: 13px; margin: 0; padding: 12px 14px 4px; }
+  .side .body { padding: 4px 14px 12px; font-size: 12.5px; }
+  .health td { padding: 5px 6px; font-size: 12px; border: 0; }
+  .ok { color: var(--good); } .bad { color: #f06b6b; }
+  .empty { padding: 40px; text-align: center; color: var(--mute); }
+  .new { font-size: 10.5px; color: var(--good); font-weight: 700; margin-left: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Funding Radar</h1>
+  <span class="sub" id="updated">loading…</span>
+</header>
+<div class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <div class="bar">
+    <div class="seg" id="view">
+      <button data-v="focus" class="on" title="Robotics, hardware, embedded, chips, sensors, drones, autonomy, ML research">Focus</button>
+      <button data-v="all">Everything</button>
+      <button data-v="starred">★ Starred</button>
+    </div>
+    <div class="seg" id="days">
+      <button data-d="2">48h</button><button data-d="7">7d</button><button data-d="30" class="on">30d</button><button data-d="90">90d</button><button data-d="0">All</button>
+    </div>
+    <span class="chips" id="stages"></span>
+    <select id="sector"><option value="">All sectors</option></select>
+    <select id="minamt">
+      <option value="0">Any amount</option><option value="1e6">≥ $1M</option><option value="5e6">≥ $5M</option>
+      <option value="2e7">≥ $20M</option><option value="1e8">≥ $100M</option>
+    </select>
+    <input type="search" id="q" placeholder="Search company, investor, description…">
+  </div>
+
+  <div class="grid">
+    <div class="panel"><table>
+      <thead><tr>
+        <th data-k="date">Date</th><th data-k="company">Company</th><th data-k="stage">Stage</th>
+        <th data-k="amount" style="text-align:right">Amount</th><th data-k="focus">Focus</th>
+        <th>Investors</th><th>Sources</th><th></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table><div class="empty" id="empty" hidden>No rounds match these filters.</div></div>
+
+    <div class="side">
+      <div class="panel"><h3>Rounds per day (last 30 days)</h3><div class="body" id="spark"></div></div>
+      <div class="panel" style="margin-top:14px"><h3>Top lead investors (current filter)</h3><div class="body" id="leads"></div></div>
+      <div class="panel" style="margin-top:14px"><h3>Source health</h3><div class="body"><table class="health" id="health"></table></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const STAGES = [["pre_seed","Pre-seed"],["seed","Seed"],["series_a","Series A"],["series_b","Series B"],["series_c_plus","C+"],["growth","Growth"],["grant","Grant"],["debt","Debt"],["unknown","Unknown"]];
+const STAGE_NAME = Object.fromEntries(STAGES);
+const FOCUS_MIN = 0.6;
+let ALL = [], state = { view: "focus", days: 30, stages: new Set(["pre_seed","seed","series_a","series_b"]), sector: "", min: 0, q: "", sort: "date", dir: -1 };
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = v => v == null ? "—" : v >= 1e9 ? `$${(v/1e9).toFixed(v>=1e10?0:1)}B` : v >= 1e6 ? `$${(v/1e6).toFixed(v>=1e8?0:1)}M` : v >= 1e3 ? `$${Math.round(v/1e3)}K` : `$${v}`;
+const dateOf = r => r.announced_on || (r.first_seen || "").slice(0,10);
+const ageDays = d => d ? (Date.now() - Date.parse(d)) / 864e5 : 9999;
+
+// stage chips
+$("#stages").innerHTML = STAGES.map(([k,n]) => `<button data-s="${k}" class="${state.stages.has(k)?"on":""}">${n}</button>`).join("");
+$("#stages").onclick = e => { const s = e.target.dataset.s; if (!s) return; state.stages.has(s) ? state.stages.delete(s) : state.stages.add(s); e.target.classList.toggle("on"); render(); };
+$("#view").onclick = e => { const v = e.target.dataset.v; if (!v) return; state.view = v; [...$("#view").children].forEach(b => b.classList.toggle("on", b === e.target)); render(); };
+$("#days").onclick = e => { const d = e.target.dataset.d; if (d == null) return; state.days = +d; [...$("#days").children].forEach(b => b.classList.toggle("on", b === e.target)); render(); };
+$("#sector").onchange = e => { state.sector = e.target.value; render(); };
+$("#minamt").onchange = e => { state.min = +e.target.value; render(); };
+$("#q").oninput = e => { state.q = e.target.value.toLowerCase(); render(); };
+document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => { const k = th.dataset.k; state.dir = state.sort === k ? -state.dir : -1; state.sort = k; render(); });
+
+function filtered() {
+  return ALL.filter(r => {
+    if (state.view === "focus" && (r.focus || 0) < FOCUS_MIN) return false;
+    if (state.view === "starred" && !r.starred) return false;
+    if (state.days && ageDays(dateOf(r)) > state.days) return false;
+    if (state.stages.size && !state.stages.has(r.stage || "unknown")) return false;
+    if (state.sector && !(r.sectors || []).includes(state.sector)) return false;
+    if (state.min && !(r.amount_usd >= state.min)) return false;
+    if (state.q) {
+      const hay = [r.company, r.description, r.summary, r.domain, ...(r.investors||[]), ...(r.lead_investors||[]), ...(r.sectors||[])].join(" ").toLowerCase();
+      if (!hay.includes(state.q)) return false;
+    }
+    return true;
+  });
+}
+
+function sortRows(rows) {
+  const so = Object.fromEntries(STAGES.map(([k],i) => [k,i]));
+  const key = { date: r => r.announced_on || "0000", company: r => (r.company||"").toLowerCase(), stage: r => so[r.stage] ?? 99,
+                amount: r => r.amount_usd ?? -1, focus: r => r.focus ?? 0 }[state.sort];
+  return rows.sort((a,b) => (key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * state.dir);
+}
+
+function render() {
+  const rows = sortRows(filtered());
+  $("#empty").hidden = rows.length > 0;
+  $("#rows").innerHTML = rows.map(r => {
+    const site = r.domain ? `https://${r.domain}` : null;
+    const fresh = ageDays((r.first_seen||"").slice(0,10)) < 1.2 ? `<span class="new">NEW</span>` : "";
+    const leads = (r.lead_investors||[]); const others = (r.investors||[]).filter(x => !leads.includes(x));
+    const inv = [...leads.map(x => `<b>${esc(x)}</b>`), ...others.slice(0,4).map(esc)].join(", ") + (others.length > 4 ? ` +${others.length-4}` : "");
+    const srcs = (r.sources||[]).filter(s => s && s.url).slice(0,3).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc((s.name||"link").slice(0,22))}</a>`).join("");
+    return `<tr class="r">
+      <td class="num" style="text-align:left" title="${r.announced_on ? "announced" : "announcement date unknown; first seen"}">${r.announced_on ? esc(r.announced_on) : `<span class=desc>date tbd</span>`}</td>
+      <td><div class="co">${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">${esc(r.company)}</a>` : esc(r.company)}${fresh}${r.verified ? `<span class="tag" title="verified by research agent" style="color:var(--good)">✓ verified</span>` : ""}
+          ${r.hq_country ? `<span class="tag">${esc(r.hq_country)}</span>` : ""}</div>
+          <div class="desc">${esc(r.description || r.summary || "")}</div>
+          <div>${(r.sectors||[]).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</div></td>
+      <td><span class="stage s-${esc(r.stage)}">${esc(STAGE_NAME[r.stage] || r.stage)}</span></td>
+      <td class="num">${money(r.amount_usd)}</td>
+      <td><span class="focus" title="${(r.focus||0).toFixed(2)}"><i style="width:${Math.round((r.focus||0)*100)}%"></i></span></td>
+      <td class="inv">${inv || "<span class=desc>—</span>"}</td>
+      <td class="src">${srcs}</td>
+      <td><button class="star ${r.starred?"on":""}" data-id="${r.id}">★</button></td></tr>`;
+  }).join("");
+  kpis(rows); spark(rows); leadsPanel(rows);
+}
+
+$("#rows").onclick = async e => {
+  const b = e.target.closest(".star"); if (!b) return;
+  await fetch(`/api/star/${b.dataset.id}`, { method: "POST" });
+  const r = ALL.find(x => x.id == b.dataset.id); r.starred = r.starred ? 0 : 1; render();
+};
+
+function kpis(rows) {
+  const total = rows.reduce((s,r) => s + (r.amount_usd || 0), 0);
+  const last2 = rows.filter(r => r.announced_on && ageDays(r.announced_on) <= 2).length;
+  const disclosed = rows.filter(r => r.amount_usd).length;
+  const early = rows.filter(r => ["pre_seed","seed"].includes(r.stage)).length;
+  $("#kpis").innerHTML = [
+    [rows.length, "rounds in view"], [last2, "announced in last 48h"], [early, "pre-seed / seed"],
+    [money(total), `disclosed capital (${disclosed} rounds)`], [ALL.filter(r => (r.focus||0) >= FOCUS_MIN).length, "focus rounds tracked (all time)"],
+  ].map(([v,l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+}
+
+function spark(rows) {
+  const days = 30, W = 290, H = 90, counts = Array(days).fill(0);
+  rows.forEach(r => { if (!r.announced_on) return; const a = Math.floor(ageDays(r.announced_on)); if (a >= 0 && a < days) counts[days-1-a]++; });
+  const max = Math.max(1, ...counts), bw = W / days;
+  $("#spark").innerHTML = `<svg viewBox="0 0 ${W} ${H+14}" width="100%">${counts.map((c,i) =>
+    `<rect x="${i*bw+1}" y="${H - c/max*H}" width="${bw-2}" height="${c/max*H}" rx="1.5" fill="var(--accent)" opacity="${i===days-1?1:.7}"><title>${c} rounds, ${days-1-i}d ago</title></rect>`).join("")}
+    <text x="0" y="${H+12}" font-size="10" fill="var(--mute)">30d ago</text><text x="${W}" y="${H+12}" font-size="10" fill="var(--mute)" text-anchor="end">today · max ${max}/day</text></svg>`;
+}
+
+function leadsPanel(rows) {
+  const m = {}; rows.forEach(r => (r.lead_investors||[]).forEach(x => m[x] = (m[x]||0) + 1));
+  const top = Object.entries(m).sort((a,b) => b[1]-a[1]).slice(0,10);
+  $("#leads").innerHTML = top.length ? top.map(([n,c]) => `<div style="display:flex;justify-content:space-between"><span>${esc(n)}</span><span class="sub">${c}</span></div>`).join("") : `<span class="sub">No lead investors in view.</span>`;
+}
+
+async function load() {
+  const [rounds, health] = await Promise.all([fetch("/api/rounds?limit=5000").then(r => r.json()), fetch("/api/health").then(r => r.json())]);
+  ALL = rounds;
+  const sectors = [...new Set(ALL.flatMap(r => r.sectors || []))].sort();
+  const cur = $("#sector").value;
+  $("#sector").innerHTML = `<option value="">All sectors</option>` + sectors.map(s => `<option ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
+  $("#updated").textContent = `${health.rounds} rounds · ${health.raw} items ingested · last new round ${(health.last_round||"").replace("T"," ").slice(0,16)} UTC`;
+  $("#health").innerHTML = `<tr><td><b>source</b></td><td><b>last run</b></td><td><b>new</b></td></tr>` + (health.runs||[]).map(h => {
+    const stale = ageDays((h.last_run||"").slice(0,10)) > 1.5;
+    return `<tr><td class="${h.last_error ? "bad" : stale ? "bad" : "ok"}" title="${esc(h.last_error||"")}">${esc(h.source)}</td><td>${esc((h.last_run||"").slice(5,16).replace("T"," "))}</td><td>${h.last_new ?? 0}</td></tr>`;
+  }).join("");
+  render();
+}
+load(); setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>

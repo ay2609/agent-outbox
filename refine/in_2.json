@@ -1,0 +1,1262 @@
+[
+ {
+  "round_id": 63,
+  "company": "UFORCE",
+  "website": null,
+  "description": "Autonomous drones plus autonomous boats and land rovers",
+  "hq_country": "Ukraine",
+  "stage": "series_a",
+  "amount_usd": 700000000.0,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "Valor Equity Partners",
+   "UK National Wealth Fund",
+   "US-Ukraine Reconstruction Investment Fund"
+  ],
+  "investors": [
+   "Valor Equity Partners",
+   "UK National Wealth Fund"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "drones",
+   "autonomy",
+   "defense",
+   "robotics"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotics-raises-genesis-ai-mosaico-nidus-technologies-se3-uforce"
+   },
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 55,
+  "company": "D-Robotics",
+  "website": null,
+  "description": "Robotics AI chips and platforms",
+  "hq_country": "China",
+  "stage": "series_c_plus",
+  "amount_usd": 400000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Kailian Capital",
+   "Mirae Asset"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "semiconductors",
+   "physical_ai",
+   "robotics"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 85,
+  "company": "ICON",
+  "website": null,
+  "description": "3D-printing construction robots for homes and infrastructure",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 200000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Baillie Gifford",
+   "BlackRock funds"
+  ],
+  "investors": [
+   "Baillie Gifford",
+   "BlackRock"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotics-raises-icon-mecka-ai-multiply-labs-mmi-ultra"
+   }
+  ]
+ },
+ {
+  "round_id": 87,
+  "company": "Medical Microinstruments (MMI)",
+  "website": null,
+  "description": "Robotic Symani system for micro- and supermicrosurgery",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 125000000.0,
+  "announced_on": "2026-10-08",
+  "lead_investors": [
+   "BioStar Capital"
+  ],
+  "investors": [
+   "BioStar Capital",
+   "S3 Ventures",
+   "Angelini Ventures"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "medtech"
+  ],
+  "sources": [
+   {
+    "name": "New Market Pitch",
+    "url": "https://newmarketpitch.com/blogs/news/surgical-robotics-funding-news"
+   }
+  ]
+ },
+ {
+  "round_id": 16,
+  "company": "Dream Labs",
+  "website": null,
+  "description": "Robot foundation model offered through a public API",
+  "hq_country": "US",
+  "stage": "seed",
+  "amount_usd": 90000000.0,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "B Capital",
+   "Kindred Ventures",
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "B Capital",
+   "Kindred Ventures",
+   "A.Capital",
+   "Unusual Ventures",
+   "Wing VC",
+   "SV Angel",
+   "Scribble VC",
+   "Adrian Aoun"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "foundation_models",
+   "physical_ai",
+   "robotics",
+   "software"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/"
+   },
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotic-raises-120ft-dream-labs-eka-robotics-origin-zap-surgical-systems"
+   },
+   {
+    "name": "Raise Track (via finsmes.com)",
+    "url": "https://www.finsmes.com/2026/10/dream-labs-raises-90m-in-seed-funding.html"
+   },
+   {
+    "name": "valueaddvc.com",
+    "url": "https://valueaddvc.com/rankings/largest-seed-rounds-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 108,
+  "company": "Remedy Robotics",
+  "website": null,
+  "description": "AI-driven robotic cardiovascular care",
+  "hq_country": null,
+  "stage": "series_b",
+  "amount_usd": 62000000.0,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "DCVC"
+  ],
+  "investors": [
+   "DCVC",
+   "UC Investments",
+   "Skip Capital",
+   "Hostplus",
+   "Build Collective",
+   "Blackbird",
+   "Divergent Capital",
+   "KdT Ventures"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "medtech"
+  ],
+  "sources": [
+   {
+    "name": "aifunding.me weekly roundup",
+    "url": "https://aifunding.me/insights/weekly-roundup-nov-16-20-2026"
+   },
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 60,
+  "company": "Humyn Labs",
+  "website": null,
+  "description": "Physical AI research and deployment startup",
+  "hq_country": "India",
+  "stage": "series_a",
+  "amount_usd": 47000000.0,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Accel",
+   "Prosus Ventures",
+   "BeeGlobal",
+   "Finserv Intelligence",
+   "Bajaj Alts AI Opportunities Fund",
+   "Dallas Venture Capital",
+   "Lighthouse Canton",
+   "Jump Trading",
+   "Trifecta Capital"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "physical_ai",
+   "ml_research",
+   "robotics"
+  ],
+  "sources": [
+   {
+    "name": "Firecrawl news search",
+    "url": "https://www.google.com/search?q=Humyn+Labs+Series+A"
+   },
+   {
+    "name": "Robotics 24/7",
+    "url": "https://www.robotics247.com/article/physical-ai-research-and-deployment-company-humyn-labs-raises-47m-in-series-a"
+   },
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 70,
+  "company": "Corridian",
+  "website": null,
+  "description": "Large autonomous underwater vehicles for transporting goods",
+  "hq_country": "United States",
+  "stage": "seed",
+  "amount_usd": 38000000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "Point72 Ventures"
+  ],
+  "investors": [
+   "Point72 Ventures",
+   "Balerion Space Ventures",
+   "Harpoon Ventures",
+   "DCVC",
+   "Marlinspike"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "autonomy",
+   "robotics",
+   "defense"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotics-raises-bioliberty-corridian-humble-robotics-syncere-tutor-intelligence"
+   },
+   {
+    "name": "thenextweb.com",
+    "url": "https://thenextweb.com/news/corridian-38m-seed-point72-underwater-drones-stealth-logistics"
+   }
+  ]
+ },
+ {
+  "round_id": 20,
+  "company": "Enact Intelligence",
+  "website": null,
+  "description": "Robot control models that sense force and touch",
+  "hq_country": "Switzerland",
+  "stage": "pre_seed",
+  "amount_usd": 30000000.0,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Redalpine",
+   "Notion Capital",
+   "Firstminute Capital"
+  ],
+  "investors": [
+   "Redalpine",
+   "Notion Capital",
+   "Firstminute Capital",
+   "Yann LeCun",
+   "Arthur Mensch",
+   "Thomas Wolf",
+   "Andrew Lonsberry"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "physical_ai",
+   "ml_research",
+   "robotics",
+   "embedded"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-hits-5-2b-as-tenstorrent-and-flapping-airplanes-lead-week-oct-18-oct-25-2026/"
+   },
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotic-raises-beyond-vision-enact-intelligence-fort-robotics-kodama-systems-reliable-robotics"
+   },
+   {
+    "name": "Raise Track (via finsmes.com)",
+    "url": "https://www.finsmes.com/2026/10/enact-intelligence-raises-30m-in-seed-funding.html"
+   }
+  ]
+ },
+ {
+  "round_id": 271,
+  "company": "Arcanus",
+  "website": null,
+  "description": "Drone/robotics company",
+  "hq_country": "Canada",
+  "stage": "series_a",
+  "amount_usd": 27000000.0,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 1.0,
+  "sectors": [
+   "drones",
+   "robotics"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 116,
+  "company": "Lute",
+  "website": null,
+  "description": "Robotics startup (details not stated on source)",
+  "hq_country": null,
+  "stage": "seed",
+  "amount_usd": 20000000.0,
+  "announced_on": "2026-11-27",
+  "lead_investors": [
+   "OTB Ventures",
+   "FORWARD.one",
+   "Seedcamp",
+   "Credo Ventures"
+  ],
+  "investors": [
+   "OTB Ventures",
+   "FORWARD.one",
+   "Seedcamp",
+   "Credo Ventures",
+   "Inovo VC",
+   "ff Venture Capital",
+   "Borusan Ventures",
+   "Naval Ravikant"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "aifunding.me weekly roundup",
+    "url": "https://aifunding.me/insights/weekly-roundup-nov-23-27-2026"
+   },
+   {
+    "name": "aifunding.me",
+    "url": "https://aifunding.me/companies/lute"
+   }
+  ]
+ },
+ {
+  "round_id": 91,
+  "company": "Lingsheng Technology",
+  "website": null,
+  "description": "Robot control software connecting hardware, AI models and task execution",
+  "hq_country": "China",
+  "stage": "series_a",
+  "amount_usd": 14500000.0,
+  "announced_on": "2026-10-08",
+  "lead_investors": [],
+  "investors": [
+   "Huafang Capital",
+   "Daohe Yuanqi",
+   "Suwen Electric Power"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "software"
+  ],
+  "sources": [
+   {
+    "name": "New Market Pitch",
+    "url": "https://newmarketpitch.com/blogs/news/industrial-robotics-funding-news"
+   }
+  ]
+ },
+ {
+  "round_id": 68,
+  "company": "Ultra",
+  "website": null,
+  "description": "Two-armed warehouse robots leased monthly, using Physical Intelligence AI",
+  "hq_country": "United States",
+  "stage": "seed",
+  "amount_usd": 12000000.0,
+  "announced_on": "2026-10-09",
+  "lead_investors": [
+   "Y Combinator",
+   "Next View"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Next View"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "physical_ai"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotics-raises-icon-mecka-ai-multiply-labs-mmi-ultra"
+   }
+  ]
+ },
+ {
+  "round_id": 137,
+  "company": "Neuron Industries",
+  "website": null,
+  "description": "AI-native industrial controller (hardware and software)",
+  "hq_country": "United States",
+  "stage": "seed",
+  "amount_usd": 10000000.0,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "FCVC",
+   "Obvious Ventures"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Thin Line Capital",
+   "Zee Prime Capital",
+   "Founder Factor"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "hardware",
+   "embedded",
+   "physical_ai"
+  ],
+  "sources": [
+   {
+    "name": "Raise Track (via finsmes.com)",
+    "url": "https://www.finsmes.com/2026/10/neuron-industries-raises-10m-in-seed-funding.html"
+   }
+  ]
+ },
+ {
+  "round_id": 80,
+  "company": "Kodama Systems",
+  "website": null,
+  "description": "Software and sensor system making forestry skidders semi-autonomous",
+  "hq_country": null,
+  "stage": "unknown",
+  "amount_usd": 7000000.0,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "Konvoy Ventures",
+   "Breakwater Ventures"
+  ],
+  "investors": [
+   "Konvoy Ventures",
+   "Breakwater Ventures"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "autonomy",
+   "robotics",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotic-raises-beyond-vision-enact-intelligence-fort-robotics-kodama-systems-reliable-robotics"
+   }
+  ]
+ },
+ {
+  "round_id": 76,
+  "company": "Bleu Robotics",
+  "website": null,
+  "description": "Foundational models for robot training based on abductive learning",
+  "hq_country": "France",
+  "stage": "pre_seed",
+  "amount_usd": 5600000.0,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Contrarian Ventures",
+   "OVNI Capital"
+  ],
+  "investors": [
+   "Contrarian Ventures",
+   "OVNI Capital",
+   "Kvanted",
+   "WEPA Ventures",
+   "Motier Ventures",
+   "Charlie Songhurst"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "physical_ai",
+   "foundation_models",
+   "robotics",
+   "humanoids"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/ai/industry-insights/robotics-raises-bleu-robotics-foundry-robotics-machenta-maxinsights-rendezvous-robotics"
+   },
+   {
+    "name": "Raise Track (via finsmes.com)",
+    "url": "https://www.finsmes.com/2026/10/bleu-robotics-raises-e5m-in-pre-seed-funding.html"
+   }
+  ]
+ },
+ {
+  "round_id": 82,
+  "company": "120ft",
+  "website": null,
+  "description": "Robot-powered microfactories sized like three shipping containers",
+  "hq_country": "Sweden",
+  "stage": "pre_seed",
+  "amount_usd": 664000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Cherry Ventures angels",
+   "EQT angels"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "robotics",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotic-raises-120ft-dream-labs-eka-robotics-origin-zap-surgical-systems"
+   }
+  ]
+ },
+ {
+  "round_id": 42,
+  "company": "DeepSeek",
+  "website": null,
+  "description": "Chinese frontier open-weight model lab",
+  "hq_country": "China",
+  "stage": "unknown",
+  "amount_usd": 15000000000.0,
+  "announced_on": "2026-11-20",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-news-november-20-2026/"
+   }
+  ]
+ },
+ {
+  "round_id": 102,
+  "company": "Zipline",
+  "website": null,
+  "description": "Drone delivery",
+  "hq_country": null,
+  "stage": "growth",
+  "amount_usd": 1500000000.0,
+  "announced_on": "2026-11-06",
+  "lead_investors": [
+   "Paradigm",
+   "WCM Investment Management",
+   "Layer Global"
+  ],
+  "investors": [
+   "Paradigm",
+   "WCM Investment Management",
+   "Layer Global",
+   "Valor Equity Partners",
+   "Fidelity",
+   "Uber",
+   "Tiger Global",
+   "JPMorgan",
+   "ARK Invest",
+   "Salesforce Ventures"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "autonomy"
+  ],
+  "sources": [
+   {
+    "name": "aifunding.me weekly roundup",
+    "url": "https://aifunding.me/insights/weekly-roundup-nov-2-6-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 8,
+  "company": "TypeSafe AI",
+  "website": null,
+  "description": "Builds Jev, a model that returns typed answers for software to use",
+  "hq_country": "US",
+  "stage": "series_a",
+  "amount_usd": 870000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Sequoia Capital",
+   "DCVC"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/"
+   }
+  ]
+ },
+ {
+  "round_id": 10,
+  "company": "Vinci",
+  "website": null,
+  "description": "AI physics simulation for chip and hardware design",
+  "hq_country": "US",
+  "stage": "series_b",
+  "amount_usd": 250000000.0,
+  "announced_on": "2026-10-06",
+  "lead_investors": [
+   "Advent",
+   "Temasek",
+   "Xora"
+  ],
+  "investors": [
+   "AMD Ventures",
+   "Eclipse",
+   "Khosla Ventures",
+   "Madrona"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "ml_research",
+   "ai_infra",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/"
+   }
+  ]
+ },
+ {
+  "round_id": 4,
+  "company": "CScale",
+  "website": null,
+  "description": "Optical interconnect for AI scale-up networking in data centers",
+  "hq_country": "US",
+  "stage": "series_c_plus",
+  "amount_usd": 145000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "Atreides Management",
+   "Valor Equity Partners",
+   "Premji Invest"
+  ],
+  "investors": [
+   "Nvidia",
+   "Intel Capital",
+   "Sutter Hill Ventures"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "ai_infra",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/weekly-ai-funding-2-6b-raised-amd-buys-world-labs/"
+   }
+  ]
+ },
+ {
+  "round_id": 49,
+  "company": "Epochal",
+  "website": null,
+  "description": "Helps developers train predictive AI models",
+  "hq_country": null,
+  "stage": "unknown",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "ai_infra",
+   "ml_research"
+  ],
+  "sources": [
+   {
+    "name": "ValueAddVC",
+    "url": "https://valueaddvc.com/rankings/this-week"
+   }
+  ]
+ },
+ {
+  "round_id": 46,
+  "company": "Agon",
+  "website": null,
+  "description": "Simulated battlefields to train and test defence AI",
+  "hq_country": "UK",
+  "stage": "series_a",
+  "amount_usd": 70000000.0,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Northzone"
+  ],
+  "investors": [
+   "Lakestar",
+   "XYZ",
+   "Lux Capital",
+   "Global Founders Capital",
+   "Speedinvest",
+   "UK Sovereign AI Fund",
+   "NSSIF"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "ml_research",
+   "defense",
+   "ai_infra"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-news-november-23-2026/"
+   },
+   {
+    "name": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261123311259/en/Agon-raises-%2470-million-in-Series-A-round-to-build-Europes-defence-AI-lab"
+   }
+  ]
+ },
+ {
+  "round_id": 74,
+  "company": "SE3",
+  "website": null,
+  "description": "Hardware-agnostic spatial awareness software for defense drones, building 3D maps from sensors",
+  "hq_country": "Germany",
+  "stage": "series_a",
+  "amount_usd": 30000000.0,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Accel",
+   "Keen",
+   "Lakestar",
+   "Seedcamp"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "autonomy",
+   "defense",
+   "drones",
+   "software",
+   "edge_ai"
+  ],
+  "sources": [
+   {
+    "name": "Automate.org Robotics raises",
+    "url": "https://www.automate.org/robotics/industry-insights/robotics-raises-genesis-ai-mosaico-nidus-technologies-se3-uforce"
+   },
+   {
+    "name": "Fortune",
+    "url": "https://www.fortune.com/2026/11/12/exclusive-se3-a-munich-startup-building-spatial-intelligence-for-military-drones-gets-30-million-in-series-a-funding/"
+   }
+  ]
+ },
+ {
+  "round_id": 13,
+  "company": "Rivercell",
+  "website": null,
+  "description": "Automated wet lab and AI model predicting how human cells respond to drugs",
+  "hq_country": "France",
+  "stage": "seed",
+  "amount_usd": 25000000.0,
+  "announced_on": null,
+  "lead_investors": [
+   "HV Capital"
+  ],
+  "investors": [
+   "HV Capital",
+   "HCVC",
+   "Alven",
+   "Bpifrance Digital Venture"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "biotech",
+   "ml_research"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/weekly-ai-funding-typesafe-ai-hits-7-5b-manus-ai-raises-500m-oct-7-oct-12-26/"
+   }
+  ]
+ },
+ {
+  "round_id": 300,
+  "company": "MetaLenX",
+  "website": null,
+  "description": "Hardware and semiconductors",
+  "hq_country": null,
+  "stage": "series_a",
+  "amount_usd": 15000000.0,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "hardware",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 153,
+  "company": "Nomadic Drone",
+  "website": null,
+  "description": "Drone company serving regulated energy sector; HQ moved to Germany",
+  "hq_country": "Germany",
+  "stage": "seed",
+  "amount_usd": 6000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Foundamental"
+  ],
+  "investors": [
+   "Verve Ventures",
+   "Cyan Ventures",
+   "Outlander VC",
+   "Asia2G Capital"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones"
+  ],
+  "sources": [
+   {
+    "name": "nordic9.com",
+    "url": "https://nordic9.com/news/nomadic-drone-raised-6-million-in-a-seed-fund/"
+   }
+  ]
+ },
+ {
+  "round_id": 62,
+  "company": "Daisytuner",
+  "website": null,
+  "description": "AI efficiency software across every chip",
+  "hq_country": "Germany",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "Elaia",
+   "LEA Ventures"
+  ],
+  "investors": [
+   "Elaia",
+   "LEA Ventures",
+   "Amadeus APEX Technology Fund",
+   "Seedcamp"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "ai_infra",
+   "software",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "Firecrawl news search",
+    "url": "https://www.google.com/search?q=Daisytuner+seed"
+   },
+   {
+    "name": "aifunding.me",
+    "url": "https://aifunding.me/companies/daisytuner"
+   }
+  ]
+ },
+ {
+  "round_id": 150,
+  "company": "Nyquis",
+  "website": null,
+  "description": "Continuous monitoring systems for the electrical grid",
+  "hq_country": "United States",
+  "stage": "seed",
+  "amount_usd": 6300000.0,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Gigascale Capital",
+   "South Park Commons"
+  ],
+  "investors": [
+   "Allison Pickens Ventures",
+   "Friale",
+   "Sovereign's Capital",
+   "Pioneer Fund",
+   "Script Capital",
+   "Lost Coast Ventures"
+  ],
+  "focus": 0.8,
+  "sectors": [
+   "energy",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "Raise Track (via finsmes.com)",
+    "url": "https://www.finsmes.com/2026/11/nyquis-raises-6-3m-in-seed-funding.html"
+   }
+  ]
+ },
+ {
+  "round_id": 222,
+  "company": "China Electronics Cloud",
+  "website": null,
+  "description": "Hardware and semiconductors company",
+  "hq_country": "China",
+  "stage": "series_b",
+  "amount_usd": 149000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 260,
+  "company": "Youji Technology",
+  "website": null,
+  "description": "Manufacturing and industrial",
+  "hq_country": "China",
+  "stage": "series_b",
+  "amount_usd": 30000000.0,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "China Mobile Chain Leader Fund"
+  ],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 31,
+  "company": "Sand.ai",
+  "website": null,
+  "description": "Video generation AI models",
+  "hq_country": null,
+  "stage": "series_a",
+  "amount_usd": 200000000.0,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.7,
+  "sectors": [
+   "foundation_models"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-news-november-9-2026/"
+   },
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 35,
+  "company": "Torus",
+  "website": null,
+  "description": "Container-sized units pairing batteries with AI inference computing",
+  "hq_country": "US",
+  "stage": "series_c_plus",
+  "amount_usd": 500000000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Magnetar"
+  ],
+  "investors": [
+   "Iconiq Capital",
+   "Origin Ventures",
+   "Trinity Capital"
+  ],
+  "focus": 0.55,
+  "sectors": [
+   "ai_infra",
+   "energy"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-news-november-10-11-2026/"
+   }
+  ]
+ },
+ {
+  "round_id": 30,
+  "company": "Traversal",
+  "website": null,
+  "description": "AI SRE agents that investigate production incidents",
+  "hq_country": "US",
+  "stage": "series_b",
+  "amount_usd": 120000000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.55,
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "sources": [
+   {
+    "name": "aifundingtracker.com",
+    "url": "https://aifundingtracker.com/ai-funding-news-november-9-2026/"
+   },
+   {
+    "name": "Traversal blog",
+    "url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre"
+   }
+  ]
+ },
+ {
+  "round_id": 243,
+  "company": "LanceDB",
+  "website": null,
+  "description": "Data and analytics",
+  "hq_country": null,
+  "stage": "series_b",
+  "amount_usd": 57500000.0,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.55,
+  "sectors": [
+   "ai_infra"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 28,
+  "company": "Trajectory",
+  "website": null,
+  "description": "Makes AI model training accessible to nontechnical experts",
+  "hq_country": "United States",
+  "stage": "series_a",
+  "amount_usd": 45000000.0,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Sequoia"
+  ],
+  "investors": [
+   "Sequoia",
+   "Nvidia",
+   "Bessemer Venture Partners",
+   "Bain Capital Ventures"
+  ],
+  "focus": 0.55,
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/"
+   }
+  ]
+ },
+ {
+  "round_id": 339,
+  "company": "Hyperbolic",
+  "website": null,
+  "description": "AI compute",
+  "hq_country": null,
+  "stage": "series_a",
+  "amount_usd": 30000000.0,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.55,
+  "sectors": [
+   "ai_infra"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-10/"
+   }
+  ]
+ },
+ {
+  "round_id": 57,
+  "company": "Alike",
+  "website": null,
+  "description": "Coordinates AI coding agents",
+  "hq_country": "UK",
+  "stage": "unknown",
+  "amount_usd": 5500000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Andreessen Horowitz",
+   "Heartcore Capital"
+  ],
+  "focus": 0.55,
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 219,
+  "company": "Onodrim Industries",
+  "website": null,
+  "description": "Defense and space company; $1.3B valuation",
+  "hq_country": null,
+  "stage": "series_a",
+  "amount_usd": 300000000.0,
+  "announced_on": "2026-11-09",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.5,
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ },
+ {
+  "round_id": 285,
+  "company": "North Vector Dynamics",
+  "website": null,
+  "description": "Defense and space; $90M valuation",
+  "hq_country": null,
+  "stage": "series_a",
+  "amount_usd": 20000000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [
+   "Tech Horizons",
+   "ONE9"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+{
+  "sources": ["edgar", "rss", "gnews", "hn", "yc"],
+  "use_claude": true,
+  "force_subscription": true,
+  "claude_bin": null,
+  "classify_model": "sonnet",
+  "sweep_model": "sonnet",
+  "refine_model": "opus",
+  "classify_batch": 25,
+  "refine_min_focus": 0.5,
+
+  "edgar": { "max_filings_per_day": 400 },
+
+  "rss": [
+    { "name": "TechCrunch Venture", "url": "https://techcrunch.com/category/venture/feed/", "funding_only": false },
+    { "name": "TechCrunch Fundraising", "url": "https://techcrunch.com/category/fundraising/feed/", "funding_only": false },
+    { "name": "TechCrunch Robotics", "url": "https://techcrunch.com/category/robotics/feed/", "funding_only": false },
+    { "name": "FinSMEs", "url": "https://www.finsmes.com/feed", "funding_only": true },
+    { "name": "The Robot Report", "url": "https://www.therobotreport.com/feed/", "funding_only": false },
+    { "name": "EU-Startups", "url": "https://www.eu-startups.com/feed/", "funding_only": false },
+    { "name": "Crunchbase News", "url": "https://news.crunchbase.com/feed/", "funding_only": false },
+    { "name": "Tech.eu", "url": "https://tech.eu/feed/", "funding_only": false },
+    { "name": "GeekWire", "url": "https://www.geekwire.com/feed/", "funding_only": false },
+    { "name": "Inc42 Funding", "url": "https://inc42.com/buzz/funding-galore/feed/", "funding_only": true },
+    { "name": "Robotics 24/7", "url": "https://www.robotics247.com/rss", "funding_only": false },
+    { "name": "PR Newswire Venture", "url": "https://www.prnewswire.com/rss/financial-services-latest-news/venture-capital-list.rss", "funding_only": true },
+    { "name": "GlobeNewswire Funding", "url": "https://www.globenewswire.com/RssFeed/subjectcode/7-Funding%20Rounds/feedTitle/GlobeNewswire%20-%20Funding%20Rounds", "funding_only": true }
+  ],
+
+  "gnews_window": "2d",
+  "gnews_queries": [
+    "robotics startup raises seed",
+    "robotics startup Series A",
+    "humanoid robot startup funding",
+    "physical AI startup raises",
+    "hardware startup raises seed round",
+    "semiconductor startup raises",
+    "chip startup Series A",
+    "embedded systems startup funding",
+    "drone startup raises",
+    "defense tech startup raises seed",
+    "edge AI startup raises",
+    "lidar OR sensor startup raises funding",
+    "AI research lab raises seed",
+    "AI lab emerges from stealth funding",
+    "\"pre-seed\" round raises",
+    "\"seed round\" raises million",
+    "\"Series A\" raises million",
+    "\"Series B\" raises million",
+    "emerges from stealth with funding"
+  ],
+
+  "hn_queries": ["raised seed", "raised series", "Launch HN", "we raised", "funding round"]
+}

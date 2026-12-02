@@ -1,0 +1,1237 @@
+[
+ {
+  "round_id": 97,
+  "company": "Bedrock Robotics",
+  "website": "bedrockrobotics.com",
+  "description": "Retrofit self-driving kits for excavators and other construction/worksite vehicles",
+  "stage": "series_c_plus",
+  "amount_usd": 600000000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [
+   "CapitalG",
+   "Emergence Capital"
+  ],
+  "investors": [
+   "CapitalG",
+   "Emergence Capital",
+   "US Innovative Technology Fund",
+   "Bessemer Venture Partners",
+   "Temasek",
+   "8VC",
+   "Georgian",
+   "Valor Equity Partners",
+   "Xora",
+   "Eclipse",
+   "Perry Creek Capital",
+   "Nvidia"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "autonomy",
+   "physical_ai"
+  ],
+  "focus": 1.0,
+  "summary": "Bedrock Robotics raised a $600M Series C at a $4.1B valuation co-led by CapitalG and Emergence Capital to scale autonomous excavators.",
+  "source_url": "https://techcrunch.com/2026/10/26/this-startups-self-driving-excavators-help-dig-up-600m-in-new-funding/",
+  "source_name": "TechCrunch",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 89,
+  "company": "CMR Surgical",
+  "website": "cmrsurgical.com",
+  "description": "Versius modular robotic system for minimally invasive soft-tissue surgery",
+  "stage": "growth",
+  "amount_usd": 400000000,
+  "announced_on": "2026-10-12",
+  "lead_investors": [
+   "Stryker"
+  ],
+  "investors": [
+   "Stryker"
+  ],
+  "hq_country": "United Kingdom",
+  "sectors": [
+   "robotics",
+   "medtech"
+  ],
+  "focus": 0.95,
+  "summary": "Cambridge-based CMR Surgical secured a ~$400M (GBP300M) preferred equity investment from Stryker, which also gets an exclusive option to acquire the company and US sales rights for Versius.",
+  "source_url": "https://www.stryker.com/us/en/about/news/2026/stryker-cmr-surgical-announce-strategic-alliance-advance-robotic-assisted-surgery.html",
+  "source_name": "Stryker press release",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 110,
+  "company": "MegaRobo",
+  "website": null,
+  "description": "AI-for-Science lab automation robotics for drug discovery plus high-precision sensing/robotics for semiconductor, optical and display manufacturing",
+  "stage": "unknown",
+  "amount_usd": 200000000,
+  "announced_on": "2026-11-19",
+  "lead_investors": [],
+  "investors": [
+   "Oman Investment Authority",
+   "CMB International",
+   "Asia Investment Capital",
+   "Granite Asia",
+   "Sinovation Ventures"
+  ],
+  "hq_country": "China",
+  "sectors": [
+   "robotics",
+   "physical_ai",
+   "sensors"
+  ],
+  "focus": 0.85,
+  "summary": "Beijing-based MegaRobo raised nearly $200M from Oman Investment Authority, CMB International and existing backers to expand AI-driven lab and manufacturing robotics.",
+  "source_url": "https://dealstreetasia.com/stories/chinese-ai4s-unicorn-megarobo-raises-funding-501557",
+  "source_name": "DealStreetAsia",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 65,
+  "company": "Foundry Robotics",
+  "website": null,
+  "description": "Autonomous factories (FoundryOS + AI-powered robotic cells) doing manufacturing-as-a-service assembly of drones, satellites, wire harnesses and AV subassemblies",
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Marlinspike Partners"
+  ],
+  "investors": [
+   "Marlinspike Partners",
+   "Khosla Ventures",
+   "Red Glass Ventures",
+   "SE Ventures",
+   "Wing VC",
+   "Axiom Ventures",
+   "Hanabi",
+   "Zero Shot Fund"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "physical_ai",
+   "hardware",
+   "defense"
+  ],
+  "focus": 0.95,
+  "summary": "Foundry Robotics raised a $100M Series A led by Marlinspike Partners to scale its 130,000 sq ft autonomous assembly factory in Emeryville, CA.",
+  "source_url": "https://pulse2.com/foundry-robotics-raises-100-million-series-a-led-by-marlinspike-partners/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 69,
+  "company": "Tutor Intelligence",
+  "website": "tutorintelligence.com",
+  "description": "Robotics foundation models and US-built warehouse robot workers (Sonny, Cassie) for picking and packing, assisted by remote human tutors",
+  "stage": "series_b",
+  "amount_usd": 75000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "Union Square Ventures",
+   "Neo"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "physical_ai"
+  ],
+  "focus": 1.0,
+  "summary": "Watertown, MA-based Tutor Intelligence raised a $75M Series B led by a16z (with USV and Neo) to scale its warehouse robot workforce.",
+  "source_url": "https://pulse2.com/tutor-intelligence-raises-75-million-series-b-led-by-andreessen-horowitz-for-ai-robotics-expansion/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 86,
+  "company": "Mecka AI",
+  "website": null,
+  "description": "Multi-sensor capture hardware and global data-collection fleets producing human-demonstration training data for robots, plus robot deployment",
+  "stage": "series_b",
+  "amount_usd": 60000000,
+  "announced_on": "2026-10-08",
+  "lead_investors": [
+   "Sequoia Capital"
+  ],
+  "investors": [
+   "Sequoia Capital",
+   "Nvidia",
+   "M12",
+   "Qualcomm Ventures",
+   "Samsung",
+   "Kindred",
+   "Framework Ventures",
+   "Neo"
+  ],
+  "hq_country": null,
+  "sectors": [
+   "physical_ai",
+   "robotics",
+   "sensors"
+  ],
+  "focus": 0.9,
+  "summary": "Mecka AI raised a $60M Series B led by Sequoia, with Nvidia, M12, Qualcomm Ventures and Samsung, to scale robot training data capture and deployment.",
+  "source_url": "https://theaiinsider.tech/2026/10/08/mecka-raises-60m-in-series-b-funding-to-build-data-and-deployment-infrastructure-for-robots/",
+  "source_name": "The AI Insider",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 105,
+  "company": "Mosaic Intelligence Labs",
+  "website": null,
+  "description": "Sensing-enabled endovascular instruments with AI spatial intelligence and a robotic interface for navigating catheters through blood vessels",
+  "stage": "seed",
+  "amount_usd": 47000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [],
+  "investors": [
+   "8VC",
+   "Fundomo",
+   "Lingotto Innovation",
+   "Obvious Ventures"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "medtech",
+   "sensors"
+  ],
+  "focus": 0.9,
+  "summary": "San Francisco-based Mosaic Intelligence Labs emerged from stealth with a $47M seed from 8VC, Fundomo, Lingotto Innovation and Obvious Ventures to build AI-guided surgical robotics for endovascular procedures.",
+  "source_url": "https://pulse2.com/mosaic-intelligence-labs-47-million-seed-funding-to-develop-ai-powered-robotic-surgical-systems/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 84,
+  "company": "ZAP Surgical Systems",
+  "website": "zapsurgical.com",
+  "description": "ZAP-X robotic radiosurgery platform for incision-free treatment of brain tumors and neurological conditions",
+  "stage": "unknown",
+  "amount_usd": 36000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [
+   "Catalio Capital Management"
+  ],
+  "investors": [
+   "Catalio Capital Management",
+   "Baheal"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "medtech"
+  ],
+  "focus": 0.9,
+  "summary": "San Carlos, CA-based ZAP Surgical raised $36M led by Catalio Capital Management, with strategic partner Baheal, to scale its ZAP-X non-invasive brain radiosurgery robot.",
+  "source_url": "https://theaiinsider.tech/2026/10/19/zap-surgical-raises-36m-in-funding-to-scale-non-invasive-robotic-brain-surgery/",
+  "source_name": "The AI Insider",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 73,
+  "company": "Nidus Technologies",
+  "website": null,
+  "description": "Robotics AI fine-tuned on teleoperation data that runs alongside existing factory robots for defense/industrial manufacturing tasks (wire harness prep, kitting, PCBs)",
+  "stage": "seed",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Costanoa",
+   "Kleiner Perkins"
+  ],
+  "investors": [
+   "Costanoa",
+   "Kleiner Perkins",
+   "Ludlow Ventures",
+   "Absolute Partners",
+   "Chris Power",
+   "Jai Malik"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "physical_ai",
+   "robotics",
+   "defense"
+  ],
+  "focus": 0.95,
+  "summary": "NYC-based Nidus raised $30M across a Costanoa-led pre-seed and Kleiner Perkins-led seed to deploy AI-driven robotics in US defense manufacturing.",
+  "source_url": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
+  "source_name": "Upstarts Media",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 77,
+  "company": "Rendezvous Robotics",
+  "website": null,
+  "description": "Modular spacecraft tiles that launch separately and autonomously maneuver, align and self-assemble into large structures in orbit",
+  "stage": "seed",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "MaC Venture Capital",
+   "Toyota Ventures"
+  ],
+  "investors": [
+   "MaC Venture Capital",
+   "Toyota Ventures",
+   "University of Michigan Endowment",
+   "Astera",
+   "Industrious Ventures",
+   "Aurelia Foundry",
+   "ATX Venture Partners",
+   "Mana Ventures"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "space",
+   "autonomy",
+   "hardware"
+  ],
+  "focus": 0.95,
+  "summary": "Golden, CO-based Rendezvous Robotics raised a $20M oversubscribed seed co-led by MaC Venture Capital and Toyota Ventures to build self-assembling modular spacecraft.",
+  "source_url": "https://pulse2.com/rendezvous-robotics-raises-20-million-seed-round-led-by-mac-venture-capital-and-toyota-ventures/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 297,
+  "company": "QuikTech",
+  "website": null,
+  "description": "Self-driving (autonomous robotic) labs for science",
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "sectors": [
+   "robotics",
+   "physical_ai"
+  ],
+  "focus": 0.8,
+  "summary": "QuikTech reportedly raised a $15M Series A to build self-driving labs for science; investors not disclosed in available sources.",
+  "source_url": "https://app.dealroom.co/news/note/quiktech-raises-15m-series-a-to-build-self-driving-labs-for-science",
+  "source_name": "Dealroom (via Work Insiders)",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 314,
+  "company": "Robros",
+  "website": null,
+  "description": "Humanoid robot maker",
+  "stage": "series_b",
+  "amount_usd": 14400000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "South Korea",
+  "sectors": [
+   "robotics",
+   "humanoids"
+  ],
+  "focus": 0.95,
+  "summary": "South Korean humanoid maker Robros reportedly closed a $14.4M first tranche of its Series B; investors not confirmed.",
+  "source_url": "https://app.dealroom.co/news/note/humanoid-maker-robros-closes-14-4m-first-tranche-of-series-b",
+  "source_name": "Dealroom (via Work Insiders)",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 51,
+  "company": "Korben",
+  "website": "korbenforpeople.com",
+  "description": "Service/cleaning/reception robots plus a manufacturer-agnostic, French-hosted robot 'brain' software layer",
+  "stage": "seed",
+  "amount_usd": 11500000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [
+   "TIRESIAS Angels",
+   "Bpifrance"
+  ],
+  "hq_country": "France",
+  "sectors": [
+   "robotics",
+   "physical_ai"
+  ],
+  "focus": 0.9,
+  "summary": "Profitable French robotics startup Korben raised EUR10.2M in seed funding from backers including TIRESIAS Angels and Bpifrance to give Europe control over its robots' AI brains.",
+  "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+  "source_name": "EU-Startups",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 95,
+  "company": "Evos",
+  "website": null,
+  "description": "Agentic operations platform: AI operators that run back-office tasks inside existing software for freight, manufacturing and other physical-economy businesses",
+  "stage": "pre_seed",
+  "amount_usd": 9000000,
+  "announced_on": "2026-10-14",
+  "lead_investors": [
+   "Uncork Capital",
+   "Field Ventures"
+  ],
+  "investors": [
+   "Uncork Capital",
+   "Field Ventures",
+   "Crosslink Capital",
+   "Utopia Capital Management",
+   "Sandwith Ventures"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "software"
+  ],
+  "focus": 0.2,
+  "summary": "New York-based Evos raised a $9M pre-seed co-led by Uncork Capital and Field Ventures for AI software operators for industrial businesses (not robotics hardware).",
+  "source_url": "https://pulse2.com/evos-raises-9-million-pre-seed-co-led-by-uncork-capital-and-field-ventures-for-autonomous-industrial-operators/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 100,
+  "company": "Aformic",
+  "website": "aformic.com",
+  "description": "Autonomous mobile robots, autonomous forklifts and the Qursor factory data platform for intralogistics and line-feeding",
+  "stage": "seed",
+  "amount_usd": 6950000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "Veteran Ventures Capital"
+  ],
+  "investors": [
+   "Veteran Ventures Capital",
+   "ff Venture Capital",
+   "Mana Ventures",
+   "Red Beard Ventures",
+   "Alamo Angels"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "robotics",
+   "autonomy",
+   "defense"
+  ],
+  "focus": 1.0,
+  "summary": "Duncan, SC-based Aformic raised a $6.95M seed led by Veteran Ventures Capital to expand its autonomous industrial robots into defense and other plants.",
+  "source_url": "https://www.automate.org/robotics/news/aformic-raises-6-95-million-seed-round-to-automate-the-industries-that-matter",
+  "source_name": "Automate.org (A3)",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 72,
+  "company": "Bioliberty",
+  "website": null,
+  "description": "Robotic/AI-powered glove for at-home hand rehabilitation after stroke and neurological conditions",
+  "stage": "series_a",
+  "amount_usd": 3300000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [
+   "Whiterock Finance",
+   "TGH Ventures",
+   "Ballad Ventures",
+   "25M Health"
+  ],
+  "hq_country": "United Kingdom",
+  "sectors": [
+   "robotics",
+   "medtech"
+  ],
+  "focus": 0.85,
+  "summary": "Bioliberty raised a $3.3M Series A extension from Whiterock Finance, TGH Ventures, Ballad Ventures and 25M Health to bring its robotic rehab glove into the home.",
+  "source_url": "https://nordic9.com/news/bioliberty-raised-33m-in-series-a-extension-f/",
+  "source_name": "Nordic9",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 114,
+  "company": "Theseus Robotics",
+  "website": null,
+  "description": "OS and AI models that turn off-the-shelf wheeled humanoids into supermarket restocking and e-grocery picking robots",
+  "stage": "pre_seed",
+  "amount_usd": 520000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [],
+  "investors": [
+   "Y Combinator"
+  ],
+  "hq_country": "Switzerland",
+  "sectors": [
+   "robotics",
+   "humanoids",
+   "physical_ai"
+  ],
+  "focus": 0.9,
+  "summary": "YC Fall 2026 company Theseus Robotics raised EUR455K (YC) to put humanoid robots to work restocking supermarkets in Europe and the US.",
+  "source_url": "https://www.eu-startups.com/2026/11/theseus-robotics-secures-e455k-to-put-robots-to-work-in-supermarkets-across-europe-and-us/",
+  "source_name": "EU-Startups",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 32,
+  "company": "OpenAI",
+  "website": "openai.com",
+  "description": "Frontier AI lab building GPT models and ChatGPT",
+  "stage": "growth",
+  "amount_usd": 11000000000,
+  "announced_on": "2026-11-06",
+  "lead_investors": [],
+  "investors": [
+   "SoftBank",
+   "MGX"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "foundation_models",
+   "ml_research"
+  ],
+  "focus": 0.7,
+  "summary": "OpenAI raised an initial $11B from investors including SoftBank and MGX as the first part of a round valuing it at $1.25T (Reuters).",
+  "source_url": "https://www.dealstreetasia.com/?p=500415",
+  "source_name": "DealStreetAsia (Reuters)",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 103,
+  "company": "Skydio",
+  "website": "skydio.com",
+  "description": "Autonomous drones and drone-as-first-responder systems for public safety, defense and enterprise",
+  "stage": "growth",
+  "amount_usd": 1200000000,
+  "announced_on": "2026-11-06",
+  "lead_investors": [
+   "Axon"
+  ],
+  "investors": [
+   "Axon"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "drones",
+   "autonomy",
+   "defense"
+  ],
+  "focus": 0.95,
+  "summary": "Axon is investing $1.2B (cash and stock) in Skydio at a $5.2B pre-money valuation and becomes its exclusive US public-safety distributor.",
+  "source_url": "https://www.suasnews.com/2026/11/axon-invests-1-2-billion-in-skydio-to-build-the-future-of-drone-as-first-responder/",
+  "source_name": "sUAS News",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 34,
+  "company": "Fractile",
+  "website": "fractile.ai",
+  "description": "AI inference chips that keep data on-chip (compute-in-memory) for much faster, cheaper LLM inference",
+  "stage": "series_c_plus",
+  "amount_usd": 720000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Thrive Capital",
+   "Founders Fund",
+   "Lightspeed",
+   "Redpoint"
+  ],
+  "investors": [
+   "Thrive Capital",
+   "Founders Fund",
+   "Lightspeed",
+   "Redpoint",
+   "CapitalG",
+   "UK Sovereign AI Fund",
+   "British Business Bank",
+   "Shopify",
+   "Balderton",
+   "Dragoneer",
+   "BlackRock"
+  ],
+  "hq_country": "United Kingdom",
+  "sectors": [
+   "semiconductors",
+   "ai_infra",
+   "hardware"
+  ],
+  "focus": 0.95,
+  "summary": "UK chip startup Fractile raised a ~GBP540M (~$720M) Series C at a >GBP5B valuation co-led by Thrive, Founders Fund, Lightspeed and Redpoint to bring its inference chips to data centers.",
+  "source_url": "https://tech.eu/2026/11/11/lightspeed-and-googles-capital-g-back-fractile-in-ps500m-plus-funding-round/",
+  "source_name": "Tech.eu",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 54,
+  "company": "Nuvacore",
+  "website": "nuvacore.ai",
+  "description": "Next-generation Arm-based CPUs (WarpCore) for AI data centers",
+  "stage": "series_a",
+  "amount_usd": 200000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Coatue"
+  ],
+  "investors": [
+   "Coatue",
+   "Arm"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "semiconductors",
+   "hardware",
+   "ai_infra"
+  ],
+  "focus": 0.95,
+  "summary": "Santa Clara-based Nuvacore, led by ex-Apple chip architect Gerard Williams III, is raising $200M+ in a Coatue-led Series A at a $2.2B+ valuation, with Arm as a strategic investor, to build AI data-center CPUs.",
+  "source_url": "https://www.reuters.com/legal/transactional/chip-startup-nuvacore-raises-more-than-200-million-22-billion-valuation-build-2026-11-30/",
+  "source_name": "Reuters",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 22,
+  "company": "Dulo",
+  "website": null,
+  "description": "Foundation models for physical hardware engineering design (tolerances, materials, manufacturability)",
+  "stage": "seed",
+  "amount_usd": 130000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [
+   "Eric Schmidt",
+   "John Doerr",
+   "DST Global",
+   "Construct Capital",
+   "Lowercarbon Capital",
+   "Marc Benioff",
+   "Ram Shriram",
+   "Yuri Milner",
+   "Bling Capital",
+   "BoxGroup",
+   "SV Angel",
+   "Haun Ventures",
+   "Scribble Ventures"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "foundation_models",
+   "ml_research",
+   "hardware"
+  ],
+  "focus": 0.75,
+  "summary": "Dulo, founded by Sebastian Thrun and Adrian Aoun, raised a $130M seed from Eric Schmidt, John Doerr, DST Global and others to build foundation models for hardware engineering.",
+  "source_url": "https://pulse2.com/dulo-raises-130-million-seed-funding-to-build-engineering-superintelligence",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 50,
+  "company": "Altair Semiconductor",
+  "website": "altair-semi.com",
+  "description": "Low-power cellular IoT modem chips (LTE-M, 5G eRedCap, NTN) for meters, trackers, wearables and AI-connected devices; spun off from Sony in 2026",
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-11-26",
+  "lead_investors": [
+   "Maverick Silicon"
+  ],
+  "investors": [
+   "Maverick Silicon",
+   "Pitango"
+  ],
+  "hq_country": "Israel",
+  "sectors": [
+   "semiconductors",
+   "edge_ai",
+   "hardware"
+  ],
+  "focus": 0.9,
+  "summary": "Israeli chipmaker Altair Semiconductor, spun off from Sony in April 2026, raised a $100M Series A led by Maverick Silicon with Pitango.",
+  "source_url": "https://www.asiabusinessoutlook.com/news/israeli-chipmaker-altair-raises-100m-in-series-a-funding-round-nwid-12859.html",
+  "source_name": "Asia Business Outlook",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 120,
+  "company": "42AI",
+  "website": "42ai.com",
+  "description": "Behavioral world model predicting human decisions, used initially by brokerages for liquidity, margin and hedging",
+  "stage": "seed",
+  "amount_usd": 62500000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [
+   "Infinity Group"
+  ],
+  "hq_country": "Israel",
+  "sectors": [
+   "ml_research",
+   "foundation_models",
+   "fintech"
+  ],
+  "focus": 0.4,
+  "summary": "Israeli-American 42AI emerged from stealth with $62.5M from its founders and Infinity Group for a behavioral world model used by brokerages.",
+  "source_url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
+  "source_name": "TechCrunch",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 261,
+  "company": "Coreshell",
+  "website": null,
+  "description": "Hardware and semiconductors (details unconfirmed)",
+  "stage": "series_b",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "sectors": [
+   "hardware",
+   "semiconductors"
+  ],
+  "focus": 0.7,
+  "summary": "Coreshell reportedly raised a $30M Series B (per Work Insiders); details and investors could not be confirmed.",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 126,
+  "company": "Bharat Semi",
+  "website": "bharatsemi.ai",
+  "description": "AI-enabled programmable image sensors combining capture, processing and AI on one chip",
+  "stage": "seed",
+  "amount_usd": 24000000,
+  "announced_on": "2026-11-15",
+  "lead_investors": [
+   "Info Edge Group",
+   "South Park Commons",
+   "Indusbridge Ventures"
+  ],
+  "investors": [
+   "Info Edge Group",
+   "South Park Commons",
+   "Indusbridge Ventures",
+   "Valour Capital",
+   "Micromax",
+   "Gaingels"
+  ],
+  "hq_country": "India",
+  "sectors": [
+   "semiconductors",
+   "sensors",
+   "edge_ai"
+  ],
+  "focus": 0.95,
+  "summary": "New Delhi-based Bharat Semi raised a $24M seed led by Info Edge, South Park Commons and Indusbridge Ventures to build AI image-sensor chips.",
+  "source_url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+  "source_name": "TechCrunch",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 38,
+  "company": "Plurai",
+  "website": "plurai.ai",
+  "description": "Simulation infrastructure (digital twins, adversarial scenarios) to test and post-train small models for enterprise AI agents",
+  "stage": "seed",
+  "amount_usd": 13000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Team8"
+  ],
+  "investors": [
+   "Team8",
+   "U&I",
+   "Velocity",
+   "Mercer",
+   "Udi Mokady"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "focus": 0.3,
+  "summary": "New York-based Plurai raised a $13M seed led by Team8 for digital-twin simulation that tests and fixes enterprise AI agents.",
+  "source_url": "https://www.thesaasnews.com/news/plurai-raises-13m-seed/",
+  "source_name": "The SaaS News",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 171,
+  "company": "Sequent",
+  "website": "sequent.inc",
+  "description": "AI-driven mathematical proof tools for formally verifying software safety and correctness",
+  "stage": "pre_seed",
+  "amount_usd": 2200000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "Frachtis",
+   "Metaplanet"
+  ],
+  "investors": [
+   "Frachtis",
+   "Metaplanet"
+  ],
+  "hq_country": "United Kingdom",
+  "sectors": [
+   "software",
+   "ml_research"
+  ],
+  "focus": 0.3,
+  "summary": "London-based Sequent, co-founded by ex-DeepMind researcher Ramana Kumar, raised a $2.2M pre-seed co-led by Frachtis and Metaplanet for AI-found proofs of software safety.",
+  "source_url": "https://aifunding.me/companies/sequent",
+  "source_name": "aifunding.me (citing TechFundingNews)",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 145,
+  "company": "Gallium Defense",
+  "website": null,
+  "description": "3D radars for drone detection",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-03",
+  "lead_investors": [
+   "Keen Venture Partners",
+   "360 Capital"
+  ],
+  "investors": [
+   "Keen Venture Partners",
+   "360 Capital",
+   "Omnes Capital",
+   "Polytechnique Ventures"
+  ],
+  "hq_country": "France",
+  "sectors": [
+   "defense",
+   "sensors",
+   "drones",
+   "hardware"
+  ],
+  "focus": 0.9,
+  "summary": "Gallium Defense reportedly raised a EUR7.1M seed for 3D drone-detection radars (source page could not be loaded to confirm details).",
+  "source_url": "https://www.finsmes.com/2026/11/gallium-defense-raises-e7-1m-in-seed-funding.html",
+  "source_name": "FinSMEs",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 182,
+  "company": "HapWare",
+  "website": null,
+  "description": "Haptic wearables for nonverbal communication",
+  "stage": "pre_seed",
+  "amount_usd": 1500000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "Adaptation Ventures"
+  ],
+  "investors": [
+   "Adaptation Ventures",
+   "Sidecut Ventures",
+   "Mines Venture Fund",
+   "Avesta Fund",
+   "The Pitch Fund"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "hardware",
+   "sensors"
+  ],
+  "focus": 0.8,
+  "summary": "HapWare reportedly raised a $1.5M pre-seed led by Adaptation Ventures for haptic wearables (source page could not be loaded to confirm).",
+  "source_url": "https://www.finsmes.com/2026/10/hapware-raises-1-5m-in-pre-seed-funding.html",
+  "source_name": "FinSMEs",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 226,
+  "company": "Ramon.Space",
+  "website": "ramon.space",
+  "description": "Radiation-hardened space computing infrastructure (processors/computers for satellites)",
+  "stage": "series_b",
+  "amount_usd": 124000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "PSG"
+  ],
+  "investors": [
+   "PSG",
+   "StageOne"
+  ],
+  "hq_country": "Israel",
+  "sectors": [
+   "space",
+   "hardware",
+   "semiconductors"
+  ],
+  "focus": 0.85,
+  "summary": "Ramon.Space reportedly raised a $124M Series B led by PSG, with StageOne, to expand space computing infrastructure (source page could not be loaded).",
+  "source_url": "https://www.citybiz.co/article/934588/ramon-space-raises-124-million-series-b-led-by-psg-to-expand-space-computing-infrastructure/",
+  "source_name": "citybiz",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 301,
+  "company": "AirEdge",
+  "website": null,
+  "description": "Cloud-native PLM and quality management (QMS) software for industrial manufacturers",
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-26",
+  "lead_investors": [
+   "Shengshi Investment"
+  ],
+  "investors": [
+   "Shengshi Investment"
+  ],
+  "hq_country": "China",
+  "sectors": [
+   "software"
+  ],
+  "focus": 0.15,
+  "summary": "AirEdge raised a CNY100M (~$15M) Series A from Shengshi Investment for cloud-native industrial PLM/QMS software.",
+  "source_url": "https://app.dealroom.co/news/note/airedge-raises-15m-series-a-for-cloud-native-industrial-software",
+  "source_name": "Dealroom",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 26,
+  "company": "Cohere",
+  "website": "cohere.com",
+  "description": "Enterprise and sovereign AI models and agents",
+  "stage": "series_c_plus",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [
+   "Schwarz Group"
+  ],
+  "investors": [
+   "Schwarz Group",
+   "Government of Canada",
+   "Nvidia",
+   "Bell Ventures",
+   "Bullhound Capital"
+  ],
+  "hq_country": "Canada",
+  "sectors": [
+   "foundation_models"
+  ],
+  "focus": 0.5,
+  "summary": "Cohere reportedly announced an initial close of a Series E led by Schwarz Group, with up to C$1.6B from the Government of Canada (amount and exact date not confirmed).",
+  "source_url": "https://aifundingtracker.com/ai-funding-oct-26-nov-1-furiosaai-bedrock-robotics-lead-2-43b-week/",
+  "source_name": "aifundingtracker.com",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 45,
+  "company": "Marlowe",
+  "website": null,
+  "description": "AI inference data centers built on Etched and AMD chips",
+  "stage": "seed",
+  "amount_usd": 277000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Accel",
+   "Bessemer",
+   "Altimeter",
+   "Atreides",
+   "Valor",
+   "Eclipse",
+   "Henry Kravis",
+   "Dara Khosrowshahi",
+   "Aaron Levie"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "ai_infra"
+  ],
+  "focus": 0.55,
+  "summary": "Bellevue, WA-based Marlowe, founded by ex-Convoy CEO Dan Lewis, raised a $277M seed led by Accel at a $1.15B valuation to build non-Nvidia AI inference data centers.",
+  "source_url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
+  "source_name": "GeekWire",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 233,
+  "company": "Go.AI",
+  "website": "go.ai",
+  "description": "On-premises private AI infrastructure (Go1 appliance, Go.OS, Go Assist) for banks, credit unions, insurers and healthcare",
+  "stage": "series_a",
+  "amount_usd": 85000000,
+  "announced_on": "2026-11-07",
+  "lead_investors": [],
+  "investors": [
+   "Updata Partners",
+   "LAUNCH",
+   "GFT Ventures"
+  ],
+  "hq_country": null,
+  "sectors": [
+   "ai_infra",
+   "hardware"
+  ],
+  "focus": 0.5,
+  "summary": "Go.AI raised an $85M Series A from Updata Partners, LAUNCH and GFT Ventures to expand private on-prem AI infrastructure for regulated industries.",
+  "source_url": "https://www.mykxlg.com/online_features/press_releases/go-ai-raises-85-million-in-series-a-funding-to-expand-private-ai-infrastructure-for/article_5d34b45a-3416-54a2-a861-7adf7390aaf5.html",
+  "source_name": "Press release (via KXLG)",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 47,
+  "company": "Zipher",
+  "website": null,
+  "description": "AI agents that autonomously manage enterprise data infrastructure (engine selection, compute allocation, scheduling)",
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "Maor Investments",
+   "Glilot Capital"
+  ],
+  "investors": [
+   "Maor Investments",
+   "Glilot Capital",
+   "TLV Partners"
+  ],
+  "hq_country": "Israel",
+  "sectors": [
+   "software",
+   "ai_infra"
+  ],
+  "focus": 0.15,
+  "summary": "Zipher raised a $45M Series A (total $53M) co-led by Maor Investments and Glilot Capital, with TLV Partners, for AI agents that run enterprise data workloads.",
+  "source_url": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
+  "source_name": "CTech (Calcalist)",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 37,
+  "company": "Graphon Labs",
+  "website": "graphonlabs.ai",
+  "description": "Graph-based persistent memory layer for AI agents across documents, video and images, including on-device memory",
+  "stage": "series_a",
+  "amount_usd": 35000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "RRE Ventures"
+  ],
+  "investors": [
+   "RRE Ventures",
+   "HP",
+   "Energy Impact Partners",
+   "Hitachi Ventures",
+   "Gaia VC"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "focus": 0.35,
+  "summary": "San Francisco-based Graphon Labs raised a $35M Series A led by RRE Ventures, with HP and Hitachi Ventures, for agent memory infrastructure.",
+  "source_url": "https://thenextweb.com/news/graphon-labs-35m-series-a-ai-agent-memory",
+  "source_name": "The Next Web",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 358,
+  "company": "Simplismart",
+  "website": "simplismart.ai",
+  "description": "AI inference optimization and deployment platform",
+  "stage": "series_b",
+  "amount_usd": 14000000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [],
+  "investors": [
+   "Nvidia",
+   "Dallas Venture Capital"
+  ],
+  "hq_country": "India",
+  "sectors": [
+   "ai_infra"
+  ],
+  "focus": 0.5,
+  "summary": "Simplismart reportedly raised a $14M Series B with Nvidia and Dallas Venture Capital for its AI inference platform (aggregator only).",
+  "source_url": "https://workinsiders.com/funding/simplismart/",
+  "source_name": "Work Insiders",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ },
+ {
+  "round_id": 164,
+  "company": "OOAK Lab",
+  "website": "ooakdata.com",
+  "description": "Licensed, anonymized real workplace data (email, chat, docs, PM tools) for AI labs to train agents",
+  "stage": "seed",
+  "amount_usd": 3700000,
+  "announced_on": "2026-12-01",
+  "lead_investors": [],
+  "investors": [
+   "Y Combinator",
+   "Paul Graham",
+   "Charlie Songhurst"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "ai_infra",
+   "software"
+  ],
+  "focus": 0.35,
+  "summary": "San Francisco-based OOAK Lab raised a $3.7M seed from Y Combinator, Paul Graham and Charlie Songhurst for real-work-environment data for AI agent training.",
+  "source_url": "https://app.fundz.net/fundings/ooak-lab-funding-round-seed-b17aa0",
+  "source_name": "Fundz",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 117,
+  "company": "Warhound",
+  "website": null,
+  "description": "Domestic supply of military and public-safety working dogs via genetics, cloning, biobanking and training, paired with defense tech",
+  "stage": "seed",
+  "amount_usd": 200000000,
+  "announced_on": "2026-10-24",
+  "lead_investors": [],
+  "investors": [
+   "In-Q-Tel",
+   "Sequoia Capital",
+   "ARK Invest",
+   "Franklin Templeton",
+   "8VC",
+   "USIT",
+   "Bob Nelsen",
+   "Breyer Capital",
+   "CAZ Investments",
+   "Neogenesis",
+   "Builders VC",
+   "Lux Capital"
+  ],
+  "hq_country": "United States",
+  "sectors": [
+   "defense",
+   "biotech"
+  ],
+  "focus": 0.2,
+  "summary": "Texas-based Warhound launched with a $200M seed from In-Q-Tel, Sequoia, ARK, 8VC and others to build a domestic supply of cloned/engineered military working dogs.",
+  "source_url": "https://pulse2.com/warhound-launches-with-200-million-seed-round-to-build-domestic-military-working-dog-supply/",
+  "source_name": "Pulse 2.0",
+  "stale": false,
+  "drop": false,
+  "verified": true
+ },
+ {
+  "round_id": 231,
+  "company": "Hypersonica",
+  "website": null,
+  "description": "Sovereign hypersonic deep-strike systems for Europe and allies",
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [
+   "Lightspeed",
+   "General Catalyst"
+  ],
+  "hq_country": null,
+  "sectors": [
+   "defense",
+   "space",
+   "hardware"
+  ],
+  "focus": 0.8,
+  "summary": "Hypersonica reportedly secured EUR100M (Series B) with Lightspeed and General Catalyst among investors to build sovereign hypersonic deep-strike systems (source page not loaded).",
+  "source_url": "https://www.eu-startups.com/2026/11/hypersonica-secures-e100-million-to-boost-sovereign-hypersonic-deep-strike-systems-for-europe-and-its-allies/",
+  "source_name": "EU-Startups",
+  "stale": false,
+  "drop": false,
+  "verified": false
+ }
+]

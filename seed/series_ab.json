@@ -1,0 +1,3111 @@
+[
+ {
+  "company": "Mirendil",
+  "website": null,
+  "description": "AI company; $1B Series A led by Kleiner Perkins and Clearlake",
+  "sectors": [
+   "foundation_models"
+  ],
+  "stage": "series_a",
+  "amount_usd": 1000000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [
+   "Kleiner Perkins",
+   "Clearlake"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Work Insiders lists Nov 13; Growth List lists Nov 12; San Francisco per Growth List"
+ },
+ {
+  "company": "UFORCE",
+  "website": null,
+  "description": "Robotics company at $6B valuation",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 700000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "US-Ukraine Reconstruction Investment Fund"
+  ],
+  "investors": [],
+  "hq_country": "United Kingdom",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "London per Growth List"
+ },
+ {
+  "company": "Genesis AI",
+  "website": null,
+  "description": "Global robotics company building general-purpose dexterous robots; $3.5B post-money",
+  "sectors": [
+   "robotics",
+   "physical_ai"
+  ],
+  "stage": "series_a",
+  "amount_usd": 500000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Khosla Ventures",
+   "Premji Invest"
+  ],
+  "investors": [],
+  "hq_country": "France",
+  "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+  "source_name": "PR Newswire",
+  "notes": "Paris per Growth List; lead investors per Work Insiders"
+ },
+ {
+  "company": "Onodrim Industries",
+  "website": null,
+  "description": "Defense and space company; $1.3B valuation",
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "stage": "series_a",
+  "amount_usd": 300000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Model ML",
+  "website": null,
+  "description": "AI company; $1.5B valuation, 18 months after stealth launch",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 250000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "General Atlantic"
+  ],
+  "investors": [
+   "General Atlantic",
+   "QED"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
+  "source_name": "General Atlantic",
+  "notes": "New York per Work Insiders"
+ },
+ {
+  "company": "Nuvacore",
+  "website": null,
+  "description": "Hardware and semiconductors company; $2.2B valuation",
+  "sectors": [
+   "semiconductors",
+   "hardware"
+  ],
+  "stage": "series_a",
+  "amount_usd": 200000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (Reuters)",
+  "notes": null
+ },
+ {
+  "company": "Sand.ai",
+  "website": null,
+  "description": "Media and marketing AI company",
+  "sectors": [
+   "foundation_models"
+  ],
+  "stage": "series_a",
+  "amount_usd": 200000000,
+  "announced_on": "2026-11-06",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Laza Medical",
+  "website": null,
+  "description": "Healthcare / medtech company",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 160000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [],
+  "investors": [
+   "Unorthodox Ventures",
+   "PA MedTech"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "China Electronics Cloud",
+  "website": null,
+  "description": "Hardware and semiconductors company",
+  "sectors": [
+   "hardware"
+  ],
+  "stage": "series_b",
+  "amount_usd": 149000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Vumedi",
+  "website": null,
+  "description": "Healthcare and digital health platform",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 140000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "T-Therapeutics",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 133000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Corma",
+  "website": null,
+  "description": "Cybersecurity; $1B valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 125000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "NEA"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Ramon.Space",
+  "website": null,
+  "description": "Space computing company",
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "stage": "series_b",
+  "amount_usd": 124000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [
+   "PSG",
+   "StageOne"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Traversal",
+  "website": null,
+  "description": "AI SRE; $1B valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 120000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre",
+  "source_name": "Traversal blog",
+  "notes": null
+ },
+ {
+  "company": "Variational",
+  "website": null,
+  "description": "Company at $1.5B valuation",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_b",
+  "amount_usd": 110000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [
+   "Peak XV",
+   "Bain Capital Crypto"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Neurosterix",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 105000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (Fierce Biotech)",
+  "notes": null
+ },
+ {
+  "company": "Nature Select",
+  "website": null,
+  "description": "Fintech and payments",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Altair Semiconductor",
+  "website": null,
+  "description": "Chipmaker",
+  "sectors": [
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-11-26",
+  "lead_investors": [],
+  "investors": [
+   "Maverick Silicon"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Rox",
+  "website": null,
+  "description": "Revenue agent for the Global 2000; $1.3B valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 100000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html",
+  "source_name": "PR Newswire",
+  "notes": null
+ },
+ {
+  "company": "Hypersonica",
+  "website": null,
+  "description": "Defense and space; EUR100M",
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [
+   "Lightspeed",
+   "General Catalyst"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Amount listed as EUR100M; USD figure approximate, converted by tracker is not stated; treat as approximate"
+ },
+ {
+  "company": "Tiberius Aerospace",
+  "website": null,
+  "description": "Defense and space; $1B valuation",
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "stage": "series_a",
+  "amount_usd": 85000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Go.AI",
+  "website": null,
+  "description": "Developer tools and infrastructure",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 85000000,
+  "announced_on": "2026-11-07",
+  "lead_investors": [],
+  "investors": [
+   "Updata Partners",
+   "LAUNCH"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Project Omega",
+  "website": null,
+  "description": "Climate and energy",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "series_a",
+  "amount_usd": 80000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Daylight Security",
+  "website": null,
+  "description": "AI-enabled threat investigation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 80000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Goldman Sachs Alternatives"
+  ],
+  "investors": [
+   "Goldman Sachs Alternatives",
+   "Craft Ventures"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://daylight.ai/blog/as-ai-threats-surge-daylight-raises-80m-led-by-goldman-sachs-alternatives",
+  "source_name": "venturecapitaltracker.com / Daylight blog",
+  "notes": null
+ },
+ {
+  "company": "Kalepa",
+  "website": null,
+  "description": "Fintech/insurance AI; $470M valuation",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 75000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [
+   "Updata Partners",
+   "Inspired Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Tutor Intelligence",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 75000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Andreessen Horowitz"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Allink Biotherapeutics",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 70000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "SDIC Unity Capital",
+   "TEDAVC"
+  ],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Agon",
+  "website": null,
+  "description": "Europe's defence AI lab; $450M valuation",
+  "sectors": [
+   "defense",
+   "ml_research"
+  ],
+  "stage": "series_a",
+  "amount_usd": 70000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [
+   "Northzone"
+  ],
+  "investors": [],
+  "hq_country": "United Kingdom",
+  "source_url": "https://www.businesswire.com/news/home/20261123311259/en/Agon-raises-%2470-million-in-Series-A-round-to-build-Europes-defence-AI-lab",
+  "source_name": "Business Wire",
+  "notes": "London; lead per Work Insiders"
+ },
+ {
+  "company": "Polymaker",
+  "website": null,
+  "description": "Robotics-tagged company",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 70000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Nevis",
+  "website": null,
+  "description": "AI company",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 70000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "EQT Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Lumaril",
+  "website": null,
+  "description": "Manufacturing and industrial; $400M valuation",
+  "sectors": [
+   "hardware"
+  ],
+  "stage": "series_a",
+  "amount_usd": 66000000,
+  "announced_on": "2026-11-01",
+  "lead_investors": [],
+  "investors": [
+   "Elad Gil",
+   "Lux Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Pulley",
+  "website": null,
+  "description": "AI-tagged company",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 64000000,
+  "announced_on": "2026-11-20",
+  "lead_investors": [],
+  "investors": [
+   "CRV",
+   "Jump Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Spines",
+  "website": null,
+  "description": "Media and marketing",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 64000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Israel",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Remedy Robotics",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 62000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "DCVC"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Humble Robotics",
+  "website": null,
+  "description": "Unified autonomy for autonomous and electric freight",
+  "sectors": [
+   "robotics",
+   "autonomy"
+  ],
+  "stage": "series_a",
+  "amount_usd": 51000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [
+   "Obvious Ventures",
+   "Energy Impact Partners"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.businesswire.com/news/home/20261105576352/en/Humble-Robotics-Raises-%2451-Million-Series-A-to-Scale-Its-Unified-Approach-to-Autonomous-and-Electric-Freight",
+  "source_name": "Business Wire",
+  "notes": "San Francisco"
+ },
+ {
+  "company": "LanceDB",
+  "website": null,
+  "description": "Data and analytics",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_b",
+  "amount_usd": 57500000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Charta Health",
+  "website": null,
+  "description": "Chart accuracy for healthcare claims",
+  "sectors": [
+   "medtech",
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 55000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Insight Partners"
+  ],
+  "investors": [
+   "Insight Partners",
+   "QuantumLight"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://www.chartahealth.com/resources/charta-series-b",
+  "source_name": "Charta blog",
+  "notes": null
+ },
+ {
+  "company": "Fathom Therapeutics",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 55000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Sutter Hill Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Arnatar",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 55000000,
+  "announced_on": "2026-11-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Casap",
+  "website": null,
+  "description": "Fintech and payments",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 56000000,
+  "announced_on": "2026-11-01",
+  "lead_investors": [],
+  "investors": [
+   "Emergence Capital",
+   "Lightspeed Venture Partners"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Zipher",
+  "website": null,
+  "description": "Developer tools and infrastructure",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 53000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [
+   "Maor Investments",
+   "Glilot Capital"
+  ],
+  "hq_country": "Israel",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Dreamteam",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 53000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Accel",
+   "Together Fund"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (TechCrunch)",
+  "notes": null
+ },
+ {
+  "company": "Ziina",
+  "website": null,
+  "description": "UAE fintech",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 52000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Altos Ventures"
+  ],
+  "hq_country": "United Arab Emirates",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Bay",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 50000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "Battery Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Everful",
+  "website": null,
+  "description": "AI and data infrastructure for global commerce",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 48500000,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Vertex Ventures Southeast Asia & India",
+   "January Capital"
+  ],
+  "investors": [
+   "Lightspeed"
+  ],
+  "hq_country": null,
+  "source_url": "https://www.prnewswire.com/news-releases/everful-raises-48-5-million-series-a-to-build-the-ai-infrastructure-layer-for-global-commerce-302945927.html",
+  "source_name": "PR Newswire",
+  "notes": null
+ },
+ {
+  "company": "Humyn Labs",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 47000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Trajectory",
+  "website": null,
+  "description": "Makes AI model training accessible to nontechnical experts; $300M valuation",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Sequoia"
+  ],
+  "investors": [
+   "Sequoia",
+   "Nvidia",
+   "Bessemer Venture Partners",
+   "Bain Capital Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/",
+  "source_name": "TechCrunch",
+  "notes": null
+ },
+ {
+  "company": "Huayi Yingfei",
+  "website": null,
+  "description": "Optics chipmaker",
+  "sectors": [
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Wenzhun",
+  "website": null,
+  "description": "Series A extension",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-11-15",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Series A extension"
+ },
+ {
+  "company": "Anaheim Bio",
+  "website": null,
+  "description": "Biotech; EUR40M",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Amount listed as EUR40M"
+ },
+ {
+  "company": "Promise Robotics",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 40000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (PR Newswire)",
+  "notes": null
+ },
+ {
+  "company": "Collective",
+  "website": null,
+  "description": "Insurance-related company",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 40000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (Coverager)",
+  "notes": null
+ },
+ {
+  "company": "Braid",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 38000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "Octopus Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Knit Health",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 35000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [
+   "NEA"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Specific Biologics",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 35000000,
+  "announced_on": "2026-11-04",
+  "lead_investors": [],
+  "investors": [
+   "Hatteras Venture Partners",
+   "Genesys Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Graphon Labs",
+  "website": null,
+  "description": "Memory for AI agents",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 35000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [
+   "RRE Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.siliconreport.com/graphon-raises-35m-series-a-led-by-rre-ventures",
+  "source_name": "Silicon Report",
+  "notes": null
+ },
+ {
+  "company": "Orakl Oncology",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 34000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [
+   "Speedinvest",
+   "Verve Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Zus Health",
+  "website": null,
+  "description": "Healthcare data platform",
+  "sectors": [
+   "medtech",
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 33000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "AidenAI",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 32000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [
+   "A91 Partners"
+  ],
+  "investors": [],
+  "hq_country": "India",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Youji Technology",
+  "website": null,
+  "description": "Manufacturing and industrial",
+  "sectors": [
+   "hardware"
+  ],
+  "stage": "series_b",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [
+   "China Mobile Chain Leader Fund"
+  ],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Coreshell",
+  "website": null,
+  "description": "Hardware and semiconductors",
+  "sectors": [
+   "semiconductors",
+   "hardware"
+  ],
+  "stage": "series_b",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Chenghengwei",
+  "website": null,
+  "description": "Hardware and semiconductors",
+  "sectors": [
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-19",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Codex",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-19",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "SE3",
+  "website": null,
+  "description": "Spatial intelligence for military drones",
+  "sectors": [
+   "drones",
+   "defense",
+   "edge_ai"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [],
+  "hq_country": "Germany",
+  "source_url": "https://www.fortune.com/2026/11/12/exclusive-se3-a-munich-startup-building-spatial-intelligence-for-military-drones-gets-30-million-in-series-a-funding/",
+  "source_name": "Fortune",
+  "notes": "Munich"
+ },
+ {
+  "company": "Thryv",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Larridin",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [
+   "Alumni Ventures",
+   "Andreessen Horowitz"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "StimCardio",
+  "website": null,
+  "description": "Medtech",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "URobotics",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 29900000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Vera Health",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 28500000,
+  "announced_on": "2026-11-01",
+  "lead_investors": [
+   "Threshold Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Onward",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 28000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Hive",
+  "website": null,
+  "description": "Media and marketing",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 27000000,
+  "announced_on": "2026-11-14",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Arcanus",
+  "website": null,
+  "description": "Drone/robotics company",
+  "sectors": [
+   "drones",
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 27000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Canada",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Shenzhen Boyin Biotechnology",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 27500000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [
+   "L'Oreal BOLD"
+  ],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Hatz AI",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 24000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Unlockt Brands",
+  "website": null,
+  "description": "K-beauty distributor",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_b",
+  "amount_usd": 24000000,
+  "announced_on": "2026-11-29",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Luminoah",
+  "website": null,
+  "description": "Mobility and logistics",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 25000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (GlobeNewswire)",
+  "notes": null
+ },
+ {
+  "company": "Nanopath",
+  "website": null,
+  "description": "Healthcare diagnostics",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 25000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [
+   "Alumni Ventures",
+   "SV Health Investors MedTech Convergence Fund"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Coframe",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 25000000,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Khosla Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Avenia",
+  "website": null,
+  "description": "Series A extension",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 25000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [
+   "Lightspeed Faction"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Series A extension"
+ },
+ {
+  "company": "Lumbra",
+  "website": null,
+  "description": "Controlled AI agent platform",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 25000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://www.siliconreport.com/lumbra-raises-25-million-to-expand-controlled-ai-agent-platform",
+  "source_name": "Silicon Report",
+  "notes": null
+ },
+ {
+  "company": "Nebuly",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 21000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [
+   "Exor Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "PhotonicX AI",
+  "website": null,
+  "description": "Hardware and semiconductors; $266M valuation",
+  "sectors": [
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 21800000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Midstream Health",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "StepSecurity",
+  "website": null,
+  "description": "Security",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (Axios)",
+  "notes": null
+ },
+ {
+  "company": "Arva",
+  "website": null,
+  "description": "Legal and compliance",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [
+   "Arthur Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "WhiteMatter",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-10",
+  "lead_investors": [],
+  "investors": [
+   "Blumberg Capital",
+   "Crew Capital"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "North Vector Dynamics",
+  "website": null,
+  "description": "Defense and space; $90M valuation",
+  "sectors": [
+   "defense",
+   "space"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [
+   "Tech Horizons",
+   "ONE9"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Dcubed",
+  "website": null,
+  "description": "Climate and energy; EUR27.2M",
+  "sectors": [
+   "space",
+   "energy"
+  ],
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [
+   "European Innovation Council",
+   "Warsaw Equity Group"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": "Amount listed as EUR27.2M"
+ },
+ {
+  "company": "Speakeasy",
+  "website": null,
+  "description": "Fintech and payments",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 18800000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [
+   "Capital One Ventures",
+   "Positive Sum"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Biomatter",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 18000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "UVC Partners"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Boba Bhai",
+  "website": null,
+  "description": "Food and beverage",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_b",
+  "amount_usd": 18000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [
+   "8i Ventures",
+   "Titan Capital Winners Fund"
+  ],
+  "hq_country": "India",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Human Biome",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 18900000,
+  "announced_on": "2026-11-17",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Poland",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Blackbird",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 17700000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Denmark",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Every",
+  "website": null,
+  "description": "AI; $110M valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 17500000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [
+   "IA Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Apricity",
+  "website": null,
+  "description": "Robotics-tagged health company",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 16100000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (MobiHealthNews)",
+  "notes": null
+ },
+ {
+  "company": "Dodai",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 16000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [],
+  "investors": [
+   "Tokyo Gas",
+   "Kaneto Capital Management"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Mechademy",
+  "website": null,
+  "description": "Industrial AI / healthcare per tracker",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 9500000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [
+   "Silverton Partners",
+   "Titanium Innovations Investments"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (citybiz)",
+  "notes": null
+ },
+ {
+  "company": "Zya",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-16",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "QuikTech",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Jiutian Chuangzhi",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Green Aero",
+  "website": null,
+  "description": "Robotics/aviation",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 14000000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [
+   "Antler Elevate",
+   "Crane Ventures"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "MetaLenX",
+  "website": null,
+  "description": "Hardware and semiconductors",
+  "sectors": [
+   "hardware",
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-25",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "AirEdge",
+  "website": null,
+  "description": "Manufacturing and industrial",
+  "sectors": [
+   "hardware"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-26",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Octopus Power",
+  "website": null,
+  "description": "Energy",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Enhanced Robotics",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-23",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Rongu Bio",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-06",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Firmly",
+  "website": null,
+  "description": "Consumer and e-commerce",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "Squarepoint Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Ambak",
+  "website": null,
+  "description": "Fintech",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [
+   "Z47",
+   "Quona Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Airhart Aeronautics",
+  "website": null,
+  "description": "Aeronautics",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders (Avi-Go)",
+  "notes": null
+ },
+ {
+  "company": "Sequel.io",
+  "website": null,
+  "description": "Video for trust",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Sorenson Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://sequel.io/blog/sequel-closes-15m-round-led-by-sorenson-capital",
+  "source_name": "Sequel blog",
+  "notes": null
+ },
+ {
+  "company": "Duet",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "Lerer Hippeau"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "4Minds",
+  "website": null,
+  "description": "AI; $500M valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-12",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Guance Cloud",
+  "website": null,
+  "description": "Cloud observability",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-13",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Henfruit",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "India",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Ripik.ai",
+  "website": null,
+  "description": "Industry AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 14000000,
+  "announced_on": "2026-11-29",
+  "lead_investors": [
+   "Gaja Capital"
+  ],
+  "investors": [
+   "Accel"
+  ],
+  "hq_country": "India",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Robros",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_b",
+  "amount_usd": 14400000,
+  "announced_on": "2026-11-27",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Palomma",
+  "website": null,
+  "description": "Fintech",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 14000000,
+  "announced_on": "2026-11-11",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "SatSure",
+  "website": null,
+  "description": "Space-data company; INR600 crore",
+  "sectors": [
+   "space"
+  ],
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-11-20",
+  "lead_investors": [],
+  "investors": [
+   "Government-backed space fund"
+  ],
+  "hq_country": "India",
+  "source_url": "https://workinsiders.com/funding/2026-11/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Journify",
+  "website": null,
+  "description": "Ad signal infrastructure",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 12000000,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://techcrunch.com/press-release/journify-raises-12m-series-a-amid-5x-growth/",
+  "source_name": "TechCrunch (press release)",
+  "notes": null
+ },
+ {
+  "company": "Finpilot",
+  "website": null,
+  "description": "AI-native operating system for institutional capital",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 10000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "Lobby Capital"
+  ],
+  "investors": [
+   "Madrona"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-11-05/",
+  "source_name": "Raise Track",
+  "notes": "Seattle"
+ },
+ {
+  "company": "Alethio Therapeutics",
+  "website": null,
+  "description": "Biopharma for myeloproliferative neoplasms",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 90000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "Sofinnova Partners",
+   "RA Capital"
+  ],
+  "investors": [],
+  "hq_country": "United Kingdom",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-11-05/",
+  "source_name": "Raise Track",
+  "notes": "Oxford"
+ },
+ {
+  "company": "FluoRok",
+  "website": null,
+  "description": "Chemical manufacturing platform",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-11-05",
+  "lead_investors": [
+   "Orano Venture Fund/Supernova Invest"
+  ],
+  "investors": [
+   "Bidra Innovation Ventures"
+  ],
+  "hq_country": "United Kingdom",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-11-05/",
+  "source_name": "Raise Track",
+  "notes": "Oxford"
+ },
+ {
+  "company": "Armadin",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 255500000,
+  "announced_on": "2026-10-15",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": "Menlo Park; from SEC Form D per tracker"
+ },
+ {
+  "company": "Salmon",
+  "website": null,
+  "description": "Fintech; $2.3B valuation",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 140000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "China",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Peak Energy",
+  "website": null,
+  "description": "Energy storage",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "series_b",
+  "amount_usd": 108000000,
+  "announced_on": "2026-10-23",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://genztech.blog/funding-tracker/",
+  "source_name": "genztech.blog / Work Insiders",
+  "notes": "Expanded Series B total $157M announced Nov 24 per genztech"
+ },
+ {
+  "company": "Boltz",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 110000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [
+   "Bessemer"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": "Boston; from SEC Form D"
+ },
+ {
+  "company": "General Compute",
+  "website": null,
+  "description": "Hardware/semiconductors; $800M valuation",
+  "sectors": [
+   "hardware",
+   "semiconductors"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": "San Francisco; SEC Form D"
+ },
+ {
+  "company": "Foundry Robotics",
+  "website": null,
+  "description": "Robotics",
+  "sectors": [
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": 100000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [
+   "Marlinspike Partners"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Setara Biosciences",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 90000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Daytona",
+  "website": null,
+  "description": "Developer infrastructure; $1B valuation",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_b",
+  "amount_usd": 60000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Albert",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 55000000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "TCV"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Broccoli",
+  "website": null,
+  "description": "Home-services AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 52000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "Khosla Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Harmonic Security",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 50000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Chubby Group",
+  "website": null,
+  "description": "Consumer; $500M valuation",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 50000000,
+  "announced_on": "2026-10-15",
+  "lead_investors": [
+   "Prysm Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Hyphenate",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [
+   "Nexus Venture Partners",
+   "B Capital"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Coherence Neuro",
+  "website": null,
+  "description": "AI/neuro",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 45000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Oxbridge Health",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 45000000,
+  "announced_on": "2026-10-23",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Infisical",
+  "website": null,
+  "description": "Security; $600M valuation",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 40000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [
+   "Elad Gil"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Bites",
+  "website": null,
+  "description": "Recruiting and HR tech",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 40000000,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders (GlobeNewswire)",
+  "notes": null
+ },
+ {
+  "company": "Baba",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 40000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "North.cloud",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_b",
+  "amount_usd": 60000000,
+  "announced_on": "2026-10-15",
+  "lead_investors": [
+   "PeakSpan Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Mach9",
+  "website": null,
+  "description": "AI mapping",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 34000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders (PR Newswire)",
+  "notes": null
+ },
+ {
+  "company": "Optivolt",
+  "website": null,
+  "description": "Climate and energy",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "series_a",
+  "amount_usd": 32000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Hyperbolic",
+  "website": null,
+  "description": "AI compute",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Avante",
+  "website": null,
+  "description": "Recruiting and HR tech",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 30000000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [
+   "Frist Cressey Ventures"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Beyond Vision",
+  "website": null,
+  "description": "Drones/robotics; EUR28M",
+  "sectors": [
+   "drones",
+   "robotics"
+  ],
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-10-23",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Portugal",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": "Amount listed as EUR28M"
+ },
+ {
+  "company": "Mave",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 28000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "Israel",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Coast",
+  "website": null,
+  "description": "Fintech and payments",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_b",
+  "amount_usd": 35000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Qualitate",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 25000000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "Insight Partners"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "SuperMe",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [
+   "Greylock Partners"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Alta",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Prism Data",
+  "website": null,
+  "description": "Fintech",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-19",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Firefly",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [
+   "Definition Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Longeye",
+  "website": null,
+  "description": "Media and marketing",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20000000,
+  "announced_on": "2026-10-21",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "AuxoAI",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 20700000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "NTTVC"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Ascerta",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 18000000,
+  "announced_on": "2026-10-20",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Hurotics",
+  "website": null,
+  "description": "Healthcare/robotics",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 18600000,
+  "announced_on": "2026-10-15",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "South Korea",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Plato",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 16000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [
+   "Nava Ventures"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Mogul",
+  "website": null,
+  "description": "Fintech; $126M valuation",
+  "sectors": [
+   "fintech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15500000,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Draper Associates"
+  ],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Libo Bio",
+  "website": null,
+  "description": "Biotech",
+  "sectors": [
+   "biotech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-10-30",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Cent",
+  "website": null,
+  "description": "Healthcare",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [],
+  "investors": [
+   "Blume Ventures",
+   "South Park Commons"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Firstwork",
+  "website": null,
+  "description": "AI",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-10-24",
+  "lead_investors": [
+   "Earlybird Venture Capital"
+  ],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Overwatch",
+  "website": null,
+  "description": "Cybersecurity",
+  "sectors": [
+   "software"
+  ],
+  "stage": "series_a",
+  "amount_usd": 15000000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": "United States",
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Simplismart",
+  "website": null,
+  "description": "AI inference",
+  "sectors": [
+   "ai_infra"
+  ],
+  "stage": "series_b",
+  "amount_usd": 14000000,
+  "announced_on": "2026-10-27",
+  "lead_investors": [],
+  "investors": [
+   "Nvidia"
+  ],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Infrared",
+  "website": null,
+  "description": "Company",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": 14000000,
+  "announced_on": "2026-10-26",
+  "lead_investors": [],
+  "investors": [],
+  "hq_country": null,
+  "source_url": "https://workinsiders.com/funding/2026-10/",
+  "source_name": "Work Insiders",
+  "notes": null
+ },
+ {
+  "company": "Emvolon",
+  "website": null,
+  "description": "Modular systems turning waste methane into biomethanol",
+  "sectors": [
+   "energy"
+  ],
+  "stage": "series_a",
+  "amount_usd": 22000000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [
+   "MassVentures",
+   "VX Ventures",
+   "Wagner Carbon"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-10-28/",
+  "source_name": "Raise Track",
+  "notes": "Woburn, MA"
+ },
+ {
+  "company": "Clinics On Cloud",
+  "website": null,
+  "description": "AI-powered preventive healthcare and diagnostics",
+  "sectors": [
+   "medtech"
+  ],
+  "stage": "series_a",
+  "amount_usd": 14260000,
+  "announced_on": "2026-10-28",
+  "lead_investors": [],
+  "investors": [
+   "Model42"
+  ],
+  "hq_country": "India",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-10-28/",
+  "source_name": "Raise Track",
+  "notes": "Pune; dated by Raise Track briefing; Work Insiders lists $12.5M on Nov 2"
+ },
+ {
+  "company": "POV Beauty",
+  "website": null,
+  "description": "Skin prep beauty brand",
+  "sectors": [
+   "other"
+  ],
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-10-20",
+  "lead_investors": [],
+  "investors": [
+   "Silas Capital",
+   "REDO Capital",
+   "Imaginary Ventures"
+  ],
+  "hq_country": "United States",
+  "source_url": "https://buttondown.com/raisetrack/archive/raise-track-update-2026-10-20/",
+  "source_name": "Raise Track",
+  "notes": "Los Angeles; amount undisclosed"
+ }
+]

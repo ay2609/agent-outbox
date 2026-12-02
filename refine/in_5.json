@@ -1,0 +1,1448 @@
+[
+ {
+  "round_id": 390,
+  "company": "XILECT",
+  "website": null,
+  "description": "System-on-chip processors for humanoid and embodied-AI robots",
+  "hq_country": "China",
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-11-12",
+  "lead_investors": [
+   "GGV Capital",
+   "Matrix Partners China"
+  ],
+  "investors": [
+   "GGV Capital",
+   "Matrix Partners China",
+   "Hengxu Capital"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "semiconductors",
+   "humanoids",
+   "physical_ai"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140400"
+   }
+  ]
+ },
+ {
+  "round_id": 391,
+  "company": "Huixi Intelligence",
+  "website": null,
+  "description": "AI chips and software platforms for humanoid and industrial robots",
+  "hq_country": "China",
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Beijing AI Industry Investment Fund"
+  ],
+  "investors": [
+   "Beijing AI Industry Investment Fund",
+   "Beijing Robotics Industry Development Investment Fund",
+   "Hidden Hill Capital",
+   "Zhengxingu Capital",
+   "Jinpu Investment",
+   "Shunwei Capital",
+   "Cathay Capital"
+  ],
+  "focus": 1.0,
+  "sectors": [
+   "semiconductors",
+   "humanoids"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139694"
+   }
+  ]
+ },
+ {
+  "round_id": 364,
+  "company": "M-Fly",
+  "website": null,
+  "description": "Ukrainian maker of laser guidance systems and stabilized imaging gimbals for drones",
+  "hq_country": "Ukraine",
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": "2026-10-02",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "defense",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "The Defense Post",
+    "url": "https://thedefensepost.com/2026/10/02/mfly-ukraine-drone-tech/"
+   }
+  ]
+ },
+ {
+  "round_id": 365,
+  "company": "Nomadic",
+  "website": null,
+  "description": "Drones that perch on and charge from energized high-voltage power lines to monitor grid conditions",
+  "hq_country": "Germany",
+  "stage": "seed",
+  "amount_usd": 6000000.0,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Foundamental"
+  ],
+  "investors": [
+   "Foundamental",
+   "Verve Ventures",
+   "Cyan Ventures",
+   "Outlander VC",
+   "Asia2G Capital"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "sensors",
+   "energy"
+  ],
+  "sources": [
+   {
+    "name": "DroneLife",
+    "url": "https://dronelife.com/2026/11/19/nomadic-power-line-drones-grid-monitoring/"
+   }
+  ]
+ },
+ {
+  "round_id": 366,
+  "company": "Alpha Unmanned Systems",
+  "website": null,
+  "description": "Small fuel-burning unmanned helicopters for tactical defense and security",
+  "hq_country": "Spain",
+  "stage": "unknown",
+  "amount_usd": 4600000.0,
+  "announced_on": "2026-11-03",
+  "lead_investors": [],
+  "investors": [
+   "Cesce",
+   "Banco Santander",
+   "Bankinter",
+   "BBVA"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "defense"
+  ],
+  "sources": [
+   {
+    "name": "DroneLife",
+    "url": "https://dronelife.com/2026/11/03/alpha-unmanned-systems-closes-e4-million-financing-round/"
+   }
+  ]
+ },
+ {
+  "round_id": 368,
+  "company": "Shield AI",
+  "website": null,
+  "description": "Builds AI autonomy software and intelligent military aircraft",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 1000000000.0,
+  "announced_on": "2026-11-18",
+  "lead_investors": [
+   "Innovation X Advisors"
+  ],
+  "investors": [
+   "Innovation X Advisors"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "defense",
+   "autonomy",
+   "drones"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-november-18-2026.md"
+   }
+  ]
+ },
+ {
+  "round_id": 369,
+  "company": "HyLight",
+  "website": null,
+  "description": "Autonomous airships / drones",
+  "hq_country": "France",
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Rubio Impact Ventures",
+   "DRW",
+   "Teampact Ventures",
+   "Ring Capital",
+   "Y Combinator"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 370,
+  "company": "Garuda Aerospace",
+  "website": null,
+  "description": "Drones and drone services for agriculture, inspection, mapping, surveillance and defense",
+  "hq_country": "India",
+  "stage": "unknown",
+  "amount_usd": 10000000.0,
+  "announced_on": "2026-10-07",
+  "lead_investors": [],
+  "investors": [
+   "Motherson family office",
+   "Aditum Investment Group"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "drones",
+   "defense"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139230"
+   }
+  ]
+ },
+ {
+  "round_id": 373,
+  "company": "Satlyt",
+  "website": null,
+  "description": "Onboard satellite AI software and cloud virtualization turning satellites into virtual AI data centers",
+  "hq_country": null,
+  "stage": "seed",
+  "amount_usd": 8000000.0,
+  "announced_on": "2026-10-13",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "space",
+   "edge_ai",
+   "software"
+  ],
+  "sources": [
+   {
+    "name": "SatNews",
+    "url": "https://satnews.com/category/business-finance/funding-venture-capital/"
+   }
+  ]
+ },
+ {
+  "round_id": 387,
+  "company": "Lingchuan Technology",
+  "website": null,
+  "description": "Specialized processors for video transcoding, analysis and generative video; Kuaishou spin-out",
+  "hq_country": "China",
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-11-04",
+  "lead_investors": [
+   "E-Town Capital (Yitang Shenghe Fund)",
+   "Qiming Venture Partners",
+   "Zhaohui Capital"
+  ],
+  "investors": [
+   "E-Town Capital (Yitang Shenghe Fund)",
+   "Qiming Venture Partners",
+   "Zhaohui Capital",
+   "Cathay Haitong Kaiyuan",
+   "Huakong Investment"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140149"
+   }
+  ]
+ },
+ {
+  "round_id": 388,
+  "company": "Xinlian Power",
+  "website": null,
+  "description": "Silicon carbide and gallium nitride power semiconductors",
+  "hq_country": "China",
+  "stage": "series_c_plus",
+  "amount_usd": null,
+  "announced_on": "2026-11-02",
+  "lead_investors": [],
+  "investors": [
+   "Inspur Information",
+   "Yuanjing Capital",
+   "Jiangfeng Electronics"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors",
+   "energy"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140053"
+   }
+  ]
+ },
+ {
+  "round_id": 389,
+  "company": "Yitai Intelligent",
+  "website": null,
+  "description": "Automotive and industrial networking chips",
+  "hq_country": "China",
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Wuxi Innovation Investment Group"
+  ],
+  "investors": [
+   "Wuxi Innovation Investment Group",
+   "Jintou Zhiyuan",
+   "Hongshan Capital"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140053"
+   }
+  ]
+ },
+ {
+  "round_id": 392,
+  "company": "Limiada",
+  "website": null,
+  "description": "Automation systems for semiconductor and optical-component manufacturing (Suzhou)",
+  "hq_country": "China",
+  "stage": "series_b",
+  "amount_usd": null,
+  "announced_on": "2026-10-22",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139694"
+   }
+  ]
+ },
+ {
+  "round_id": 393,
+  "company": "Avicena",
+  "website": null,
+  "description": "MicroLED-based optical interconnects for AI",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors",
+   "photonics"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 394,
+  "company": "MintNeuro",
+  "website": null,
+  "description": "Neurotech semiconductors / chips",
+  "hq_country": "United Kingdom",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [
+   "Odyssey Ventures"
+  ],
+  "investors": [
+   "Odyssey Ventures",
+   "33East",
+   "JSK Investments",
+   "Alumni Ventures",
+   "Empirical Ventures",
+   "Jumpspace Ventures"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "semiconductors",
+   "medtech"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 395,
+  "company": "Photon Bridge",
+  "website": null,
+  "description": "Optical engines for AI and telecom",
+  "hq_country": "Netherlands",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Amadeus APEX Technology Fund",
+   "360 Capital",
+   "Innovation Industries",
+   "Faber",
+   "BOM"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "photonics",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 399,
+  "company": "Quanfluence",
+  "website": null,
+  "description": "Full-stack photonic quantum computer (chips, electronics, software)",
+  "hq_country": "India",
+  "stage": "unknown",
+  "amount_usd": 10000000.0,
+  "announced_on": "2026-10-07",
+  "lead_investors": [
+   "Chiratae Ventures"
+  ],
+  "investors": [
+   "Chiratae Ventures",
+   "Rainmatter by Zerodha",
+   "Pi Ventures"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "other",
+   "photonics",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139230"
+   }
+  ]
+ },
+ {
+  "round_id": 402,
+  "company": "Edge Sound",
+  "website": null,
+  "description": "AI hardware startup (details not stated)",
+  "hq_country": null,
+  "stage": "unknown",
+  "amount_usd": 2000000.0,
+  "announced_on": "2026-10-27",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "hardware",
+   "edge_ai"
+  ],
+  "sources": [
+   {
+    "name": "AIFunding.me",
+    "url": "https://aifunding.me/insights/weekly-roundup-oct-26-30-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 403,
+  "company": "Tractian",
+  "website": null,
+  "description": "Industrial AI using sensors and software to predict equipment failures",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 130000000.0,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Sapphire Ventures",
+   "M&G Catalyst"
+  ],
+  "investors": [
+   "Sapphire Ventures",
+   "M&G Catalyst",
+   "N47",
+   "General Catalyst",
+   "Bosch Ventures",
+   "Y Combinator"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "sensors",
+   "edge_ai",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/2026/10/23/startup-funding-news-today-october-23-2026-helion-slingshot-xona-warhound-tractian-more/"
+   }
+  ]
+ },
+ {
+  "round_id": 408,
+  "company": "Skyfly Technologies",
+  "website": null,
+  "description": "Electric and hybrid-electric VTOL aircraft",
+  "hq_country": "United Kingdom",
+  "stage": "seed",
+  "amount_usd": 9700000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "energy",
+   "drones",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Mean CEO Blog",
+    "url": "https://blog.mean.ceo/european-startups-news-november-2026/"
+   }
+  ]
+ },
+ {
+  "round_id": 409,
+  "company": "Universal Quantum",
+  "website": null,
+  "description": "Trapped-ion quantum chips linked into modular fault-tolerant quantum computers",
+  "hq_country": "United Kingdom",
+  "stage": "series_a",
+  "amount_usd": 100000000.0,
+  "announced_on": "2026-10-08",
+  "lead_investors": [
+   "DCVC",
+   "Firgun Ventures"
+  ],
+  "investors": [
+   "DCVC",
+   "Firgun Ventures",
+   "EDBI",
+   "Artal",
+   "Integral GlobalTech",
+   "Main Sequence",
+   "Hostplus",
+   "NGS Super",
+   "IAG Capital",
+   "EdenBase",
+   "Dave Baszucki",
+   "Nauta Capital",
+   "The Venture Collective"
+  ],
+  "focus": 0.85,
+  "sectors": [
+   "other",
+   "semiconductors",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/2026/10/08/universal-quantum-raises-over-100-million-series-a/"
+   }
+  ]
+ },
+ {
+  "round_id": 410,
+  "company": "Riverlane",
+  "website": null,
+  "description": "Quantum error-correction technology for quantum computers",
+  "hq_country": "United Kingdom",
+  "stage": "series_c_plus",
+  "amount_usd": 140000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.85,
+  "sectors": [
+   "other",
+   "semiconductors"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 380,
+  "company": "Foundational",
+  "website": null,
+  "description": "Commercial high-precision satellite positioning network using laser ranging",
+  "hq_country": "United Kingdom",
+  "stage": "pre_seed",
+  "amount_usd": null,
+  "announced_on": "2026-10-01",
+  "lead_investors": [],
+  "investors": [
+   "Inflection",
+   "BACKED VC",
+   "Final Frontier",
+   "Adjacent",
+   "Type One Ventures"
+  ],
+  "focus": 0.8,
+  "sectors": [
+   "space",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139044"
+   }
+  ]
+ },
+ {
+  "round_id": 398,
+  "company": "MuRay",
+  "website": null,
+  "description": "Deeptech imaging hardware",
+  "hq_country": "Germany",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "First Momentum Ventures",
+   "Caelora",
+   "Superangel",
+   "Matsch VC",
+   "Arcas Ventures",
+   "Tiny VC",
+   "Nordic Science Investments"
+  ],
+  "focus": 0.8,
+  "sectors": [
+   "hardware",
+   "sensors"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 400,
+  "company": "OSCP",
+  "website": null,
+  "description": "Photonic gyroscopes and inertial sensors for GPS-denied navigation",
+  "hq_country": "Canada",
+  "stage": "series_a",
+  "amount_usd": null,
+  "announced_on": "2026-10-01",
+  "lead_investors": [
+   "New Science Ventures"
+  ],
+  "investors": [
+   "New Science Ventures",
+   "Emerging Ventures",
+   "2050 Capital"
+  ],
+  "focus": 0.8,
+  "sectors": [
+   "sensors",
+   "photonics",
+   "defense"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139044"
+   }
+  ]
+ },
+ {
+  "round_id": 234,
+  "company": "Project Omega",
+  "website": null,
+  "description": "Climate and energy",
+  "hq_country": "United States",
+  "stage": "series_a",
+  "amount_usd": 80000000.0,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "B Capital"
+  ],
+  "investors": [
+   "B Capital",
+   "noa VC",
+   "645 Ventures",
+   "Starship Ventures",
+   "Mantis Ventures",
+   "Decisive Point",
+   "Virta Ventures",
+   "Pace Ventures",
+   "Essential Capital",
+   "Washington Harbour Partners"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "energy",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Work Insiders",
+    "url": "https://workinsiders.com/funding/2026-11/"
+   },
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140317"
+   }
+  ]
+ },
+ {
+  "round_id": 323,
+  "company": "Peak Energy",
+  "website": null,
+  "description": "Energy storage",
+  "hq_country": "United States",
+  "stage": "series_b",
+  "amount_usd": 108000000.0,
+  "announced_on": "2026-10-21",
+  "lead_investors": [
+   "General Motors Ventures"
+  ],
+  "investors": [
+   "General Motors Ventures",
+   "Maverick Silicon",
+   "Infinite Capital",
+   "Eclipse",
+   "Xora Innovation",
+   "LG Technology Ventures"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "energy",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "genztech.blog / Work Insiders",
+    "url": "https://genztech.blog/funding-tracker/"
+   },
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/2026/10/22/startup-funding-news-today-october-22-2026-flapping-airplanes-legora-mach9-peak-energy-whop-more/"
+   }
+  ]
+ },
+ {
+  "round_id": 363,
+  "company": "Furientis",
+  "website": null,
+  "description": "Builds low-cost interceptor missiles assembled from readily available components; has a funded Pentagon contract",
+  "hq_country": "United States",
+  "stage": "seed",
+  "amount_usd": 25000000.0,
+  "announced_on": "2026-10-06",
+  "lead_investors": [
+   "Benchmark"
+  ],
+  "investors": [
+   "Benchmark"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "defense",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/10/06/furientis-lands-25m-from-benchmark-to-mass-produce-low-cost-missile-interceptors/"
+   }
+  ]
+ },
+ {
+  "round_id": 367,
+  "company": "Firehawk Defense",
+  "website": null,
+  "description": "Rocket propulsion and munitions components for defense; expanding domestic production",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 150000000.0,
+  "announced_on": "2026-10-29",
+  "lead_investors": [
+   "Advent International",
+   "Rochefort Asset Management"
+  ],
+  "investors": [
+   "Advent International",
+   "Rochefort Asset Management"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "defense",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/2026/10/30/startup-funding-news-today-october-30-2026-kalshi-cohere-bites-dulo-opentrons-firehawk-defense-more/"
+   }
+  ]
+ },
+ {
+  "round_id": 374,
+  "company": "Xona Space Systems",
+  "website": null,
+  "description": "Commercial LEO satellite navigation (PNT) network for autonomous machines",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 250000000.0,
+  "announced_on": "2026-10-22",
+  "lead_investors": [
+   "Future Ventures"
+  ],
+  "investors": [
+   "Future Ventures",
+   "Industrious Ventures"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/2026/10/23/startup-funding-news-today-october-23-2026-helion-slingshot-xona-warhound-tractian-more/"
+   }
+  ]
+ },
+ {
+  "round_id": 375,
+  "company": "CesiumAstro",
+  "website": null,
+  "description": "Satellite phased-array communications; deploying Synchronicity constellation",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 730000000.0,
+  "announced_on": "2026-11-08",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "SatNews",
+    "url": "https://satnews.com/category/business-finance/funding-venture-capital/"
+   }
+  ]
+ },
+ {
+  "round_id": 376,
+  "company": "Northwood Space",
+  "website": null,
+  "description": "Flat-panel phased-array ground stations and shared ground-station network for satellites",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 375000000.0,
+  "announced_on": "2026-11-02",
+  "lead_investors": [
+   "Andreessen Horowitz",
+   "DFJ Growth"
+  ],
+  "investors": [
+   "Andreessen Horowitz",
+   "DFJ Growth",
+   "Alpine Space Ventures",
+   "Washington Harbour Partners",
+   "Stepstone Activate",
+   "In-Q-Tel"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140053"
+   }
+  ]
+ },
+ {
+  "round_id": 377,
+  "company": "Kepler Communications",
+  "website": null,
+  "description": "Optical data relay satellite network (100 Gbps optical relay fleet)",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 430000000.0,
+  "announced_on": "2026-12-01",
+  "lead_investors": [
+   "Georgian"
+  ],
+  "investors": [
+   "Georgian"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware",
+   "photonics"
+  ],
+  "sources": [
+   {
+    "name": "SatNews",
+    "url": "https://satnews.com/category/business-finance/funding-venture-capital/"
+   }
+  ]
+ },
+ {
+  "round_id": 378,
+  "company": "Revolv Space",
+  "website": null,
+  "description": "Solar array drive assemblies, hinges and power transfer systems for satellites",
+  "hq_country": "Italy",
+  "stage": "series_a",
+  "amount_usd": 5600000.0,
+  "announced_on": "2026-11-11",
+  "lead_investors": [
+   "Deep Ocean Capital SGR"
+  ],
+  "investors": [
+   "Deep Ocean Capital SGR",
+   "Primo Capital SGR",
+   "CDP Venture Capital",
+   "Sole Ventures"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "SatNews",
+    "url": "http://satnews.com/2026/11/11/revolv-space-secures-e5m-series-a-to-expand-smallsat-mechanism-production/"
+   }
+  ]
+ },
+ {
+  "round_id": 382,
+  "company": "Myriota",
+  "website": null,
+  "description": "Satellite IoT connectivity",
+  "hq_country": null,
+  "stage": "series_c_plus",
+  "amount_usd": 40000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [
+   "Main Sequence"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "space",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 396,
+  "company": "Phononic Vibes",
+  "website": null,
+  "description": "Acoustic hardware",
+  "hq_country": "Italy",
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "CDP Venture Capital",
+   "360 Capital",
+   "Jolt Capital",
+   "SkyDeck Berkeley",
+   "EUREKA! Venture SGR"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 397,
+  "company": "Sonexos",
+  "website": null,
+  "description": "Active noise control hardware",
+  "hq_country": "Switzerland",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Valquest Partners",
+   "Bosch Ventures"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Vestbee",
+    "url": "https://vestbee.com/insights/articles/top-european-funding-rounds-closed-in-october-2026"
+   }
+  ]
+ },
+ {
+  "round_id": 401,
+  "company": "Brelyon",
+  "website": null,
+  "description": "Headset-free immersive virtual display systems",
+  "hq_country": "United States",
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-november-18-2026.md"
+   }
+  ]
+ },
+ {
+  "round_id": 404,
+  "company": "Group14 Technologies",
+  "website": null,
+  "description": "Silicon-carbon battery anode materials; expanding manufacturing into Spain",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 169000000.0,
+  "announced_on": "2026-10-29",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "energy",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/2026/10/30/startup-funding-news-today-october-30-2026-kalshi-cohere-bites-dulo-opentrons-firehawk-defense-more/"
+   }
+  ]
+ },
+ {
+  "round_id": 405,
+  "company": "Vensum Power",
+  "website": null,
+  "description": "Power-conversion technology",
+  "hq_country": null,
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "energy",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "StartupRise",
+    "url": "https://startuprise.co.uk/top-funding-wrap-of-the-week-2-november-6-november-2026/"
+   }
+  ]
+ },
+ {
+  "round_id": 406,
+  "company": "Helical Fusion",
+  "website": null,
+  "description": "Helical stellarator fusion power developer",
+  "hq_country": "Japan",
+  "stage": "grant",
+  "amount_usd": 126000000.0,
+  "announced_on": "2026-11-18",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "energy",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-november-18-2026.md"
+   }
+  ]
+ },
+ {
+  "round_id": 412,
+  "company": "Sunfox Technologies",
+  "website": null,
+  "description": "Spandan portable ECG device with remote cardiac review software",
+  "hq_country": "India",
+  "stage": "series_a",
+  "amount_usd": 7000000.0,
+  "announced_on": "2026-10-07",
+  "lead_investors": [],
+  "investors": [
+   "Ashish Kacholia",
+   "Lashit Sanghvi",
+   "Alchemy Capital",
+   "3one4 Capital"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "medtech",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=139230"
+   }
+  ]
+ },
+ {
+  "round_id": 413,
+  "company": "Nominal",
+  "website": null,
+  "description": "Software to collect and analyze test data from physical hardware systems",
+  "hq_country": "United States",
+  "stage": "series_c_plus",
+  "amount_usd": 240000000.0,
+  "announced_on": "2026-11-09",
+  "lead_investors": [
+   "Lightspeed Venture Partners",
+   "Insight Partners"
+  ],
+  "investors": [
+   "Lightspeed Venture Partners",
+   "Insight Partners",
+   "Lux Capital",
+   "Sequoia Capital",
+   "General Catalyst",
+   "Founders Fund",
+   "Avenir",
+   "Salesforce Ventures",
+   "Lockheed Martin Ventures"
+  ],
+  "focus": 0.75,
+  "sectors": [
+   "software",
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "techstartups.com",
+    "url": "https://techstartups.com/?p=140317"
+   }
+  ]
+ },
+ {
+  "round_id": 414,
+  "company": "Connexin",
+  "website": null,
+  "description": "Hardware-sector deal listed by Tech.eu (no description on source)",
+  "hq_country": null,
+  "stage": "debt",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.75,
+  "sectors": [
+   "hardware"
+  ],
+  "sources": [
+   {
+    "name": "Tech.eu",
+    "url": "https://funding.tech.eu/sectors/hardware/2026"
+   }
+  ]
+ },
+ {
+  "round_id": 371,
+  "company": "Tumbleweed",
+  "website": null,
+  "description": "In-orbit research and space technology platform",
+  "hq_country": "Austria",
+  "stage": "seed",
+  "amount_usd": null,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "StartupRise",
+    "url": "https://startuprise.co.uk/top-funding-wrap-of-the-week-2-november-6-november-2026/"
+   }
+  ]
+ },
+ {
+  "round_id": 372,
+  "company": "Pai Defence",
+  "website": null,
+  "description": "Defence startup (sector details not stated on source)",
+  "hq_country": null,
+  "stage": "pre_seed",
+  "amount_usd": 5000000.0,
+  "announced_on": "2026-11-24",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.5,
+  "sectors": [
+   "defense"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 379,
+  "company": "RBC Signals",
+  "website": null,
+  "description": "Satellite ground-station / signals services",
+  "hq_country": null,
+  "stage": "growth",
+  "amount_usd": 10000000.0,
+  "announced_on": "2026-11-19",
+  "lead_investors": [
+   "Washington Harbour Partners"
+  ],
+  "investors": [
+   "Washington Harbour Partners"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "SatNews",
+    "url": "https://satnews.com/category/business-finance/funding-venture-capital/"
+   }
+  ]
+ },
+ {
+  "round_id": 381,
+  "company": "Astrobase",
+  "website": null,
+  "description": "Space technology startup (launch vehicles)",
+  "hq_country": "India",
+  "stage": "series_a",
+  "amount_usd": 75000000.0,
+  "announced_on": "2026-11-29",
+  "lead_investors": [
+   "Peak XV Partners"
+  ],
+  "investors": [
+   "Peak XV Partners"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 383,
+  "company": "Reflect Orbital",
+  "website": null,
+  "description": "Space company using orbital mirrors to redirect sunlight to Earth",
+  "hq_country": "United States",
+  "stage": "unknown",
+  "amount_usd": 73500000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Buckley Ventures",
+   "Convective Capital",
+   "Lux Capital",
+   "Salesforce Ventures",
+   "Sequoia Capital",
+   "Starship Ventures",
+   "The Uncommon Group"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "space",
+   "energy"
+  ],
+  "sources": [
+   {
+    "name": "AlleyWatch",
+    "url": "https://alleywatch.com/?p=167968"
+   }
+  ]
+ },
+ {
+  "round_id": 384,
+  "company": "Cosmoserve Space",
+  "website": null,
+  "description": "Spacetech startup",
+  "hq_country": "India",
+  "stage": "unknown",
+  "amount_usd": 6000000.0,
+  "announced_on": null,
+  "lead_investors": [],
+  "investors": [
+   "Rebright Partners",
+   "Aranya Holdings",
+   "Naandi Ventures",
+   "AUM Ventures",
+   "Shakti VC"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "YourStory",
+    "url": "https://yourstory.com/2026/11/weekly-funding-roundup-oct-31-nov-6-sharp-rise-in-capital-inflow"
+   }
+  ]
+ },
+ {
+  "round_id": 385,
+  "company": "Caelus Space",
+  "website": null,
+  "description": "Space startup (sector label AI on source)",
+  "hq_country": null,
+  "stage": "pre_seed",
+  "amount_usd": 3000000.0,
+  "announced_on": "2026-11-30",
+  "lead_investors": [],
+  "investors": [],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ },
+ {
+  "round_id": 386,
+  "company": "Satelyx",
+  "website": null,
+  "description": "Space infrastructure",
+  "hq_country": null,
+  "stage": "unknown",
+  "amount_usd": null,
+  "announced_on": "2026-11-30",
+  "lead_investors": [
+   "Headline Asia"
+  ],
+  "investors": [
+   "Headline Asia"
+  ],
+  "focus": 0.5,
+  "sectors": [
+   "space"
+  ],
+  "sources": [
+   {
+    "name": "StartupHub.ai",
+    "url": "https://www.startuphub.ai/recent-funding-rounds"
+   }
+  ]
+ }
+]
